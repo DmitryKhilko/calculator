@@ -1,0 +1,113 @@
+name: Calculator CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: astral-sh/setup-uv@v7
+        with:
+          version: '0.13.15'
+          enable-cache: true
+      - name: Python 3.14 and locked dependencies
+        run: |
+          uv python install 3.14.11
+          uv sync --locked
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: React build
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run build
+      - name: Traceability check
+        run: uv run --locked python scripts/trace_check.py check
+      - name: Unit, API and trace tests
+        run: uv run --locked pytest -q -m "not ui" --junitxml=test-results/non-ui.xml
+      - name: Install Chromium with dependencies
+        run: uv run --locked playwright install --with-deps chromium
+      - name: Browser tests
+        run: uv run --locked pytest -q -m ui --junitxml=test-results/ui.xml
+      - name: Zensical build
+        run: uv run --locked zensical build --strict
+      - name: Upload test reports
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: test-results
+          path: test-results/
+          if-no-files-found: ignore
+      - name: Upload documentation
+        uses: actions/upload-artifact@v6
+        with:
+          name: zensical-site
+          path: site/
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    needs: verification
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build Docker image
+        run: docker build -t calculator:ci .
+      - name: Run and smoke test
+        run: |
+          set -euo pipefail
+          docker run -d --name calculator-ci -p 127.0.0.1:8000:8000 calculator:ci
+          trap 'docker logs calculator-ci; docker rm -f calculator-ci' EXIT
+          for i in {1..30}; do
+            if [ "$(docker inspect -f '{{.State.Health.Status}}' calculator-ci)" = healthy ]; then break; fi
+            sleep 2
+          done
+          test "$(docker inspect -f '{{.State.Health.Status}}' calculator-ci)" = healthy
+          docker exec calculator-ci /app/.venv/bin/python -c '
+          import os, shutil, importlib.util
+          assert os.getuid() == 10001 and not shutil.which("node")
+          assert all(importlib.util.find_spec(m) is None for m in ("pytest","playwright","zensical","httpx2","gherkin"))'
+          python3 - <<'PY'
+          import json, re, urllib.request as http
+          from urllib.error import HTTPError
+          base = "http://127.0.0.1:8000"
+          def get(path):
+              with http.urlopen(base + path, timeout=5) as response:
+                  assert response.status == 200
+                  return response.read().decode()
+
+          assert json.loads(get("/api/v1/health")) == {"status":"ok"}
+          html = get("/")
+          assert 'lang="ru"' in html and "Калькулятор" in html
+          for ext in ("js", "css"):
+              path = re.search(r'"/assets/[^"]+\.' + ext + '"', html)[0].strip('"')
+              asset = get(path)
+              assert asset.strip() and "<!doctype" not in asset.lower()
+              print(path, len(asset))
+          for op, left, right, expected in [
+              ("add","0.1","0.2","0.3"), ("subtract","2","7","-5"), ("add","abc","2",None)
+          ]:
+              data = json.dumps(dict(operation=op, left=left, right=right)).encode()
+              req = http.Request(base + "/api/v1/calculate", data, {"Content-Type":"application/json"})
+              try:
+                  response = http.urlopen(req, timeout=5)
+              except HTTPError as exc:
+                  response = exc
+              body = json.load(response)
+              print(op, response.status, body)
+              if expected is None:
+                  assert response.status == 422 and set(body) == {"error"}
+                  assert body["error"]["code"] == "validation_error" and "left" in body["error"]["fields"]
+              else:
+                  assert response.status == 200 and body == {"result":expected}
+          PY
