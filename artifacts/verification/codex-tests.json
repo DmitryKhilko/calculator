@@ -1,0 +1,540 @@
+{
+  "commit": "4912b2afe24552ed519652c263d38b52b3dbdb1c",
+  "python": "3.14.11",
+  "uv": "0.13.15",
+  "node": "24.22.3",
+  "chromium": "156.0.8078.79",
+  "passed": 102,
+  "failed": 0,
+  "skipped": 0,
+  "tests": [
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_add[ADD-01]",
+      "time": "0.009"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_add[ADD-02]",
+      "time": "0.006"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_add[ADD-03]",
+      "time": "0.006"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_add[ADD-04]",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_add[ADD-05]",
+      "time": "0.006"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_add[ADD-06]",
+      "time": "0.006"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_add[ADD-07]",
+      "time": "0.006"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_subtract[SUB-01]",
+      "time": "0.006"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_subtract[SUB-02]",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_subtract[SUB-03]",
+      "time": "0.006"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_subtract[SUB-04]",
+      "time": "0.011"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_subtract[SUB-05]",
+      "time": "0.006"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_subtract[SUB-06]",
+      "time": "0.006"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_subtract[SUB-07]",
+      "time": "0.008"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_operand[INV-01]",
+      "time": "0.006"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_operand[INV-02]",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_operand[INV-03]",
+      "time": "0.004"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_operand[INV-04]",
+      "time": "0.006"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_operand[INV-05]",
+      "time": "0.009"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_operand[INV-06]",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_operand[INV-07]",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_operand[INV-08]",
+      "time": "0.004"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_operand[INV-09]",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_operand[INV-10]",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_operand[INV-11]",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_operand[INV-12]",
+      "time": "0.004"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_operand[INV-13]",
+      "time": "0.008"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_request[REQ-01]",
+      "time": "0.004"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_request[REQ-02]",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_request[REQ-03]",
+      "time": "0.004"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_request[REQ-04]",
+      "time": "0.007"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_request[REQ-05]",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_request[REQ-06]",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_bad_request[REQ-07]",
+      "time": "0.004"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_no_input_leak",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_health_and_independent_requests",
+      "time": "0.010"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_openapi",
+      "time": "0.009"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_unreadable_json[invalid-encoding]",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.api.test_api",
+      "name": "test_unreadable_json[oversized-number]",
+      "time": "0.005"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_extraction",
+      "time": "0.009"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_impact",
+      "time": "0.011"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_reverse_impact",
+      "time": "0.010"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_id_schema[BR-028-True]",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_id_schema[BR-COUNTRY-001-True]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_id_schema[FR-COUNTRY-CREATE-001-True]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_id_schema[F-CALC-True]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_id_schema[SF-CALC-SUB-True]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_id_schema[SF-G-PAG-True]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_id_schema[FR-G-PAG-001-True]",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_id_schema[AC-CALC-001-True]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_id_schema[BR-CALC-ADD-001-False]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_id_schema[SR-CALC-001-False]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_id_schema[FR-001-False]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_id_schema[AC-G-001-False]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_id_schema[BG-1-False]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_id_schema[F-CALC-001-False]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.quality.test_trace_check",
+      "name": "test_real_file_change",
+      "time": "0.038"
+    },
+    {
+      "classname": "tests.ui.test_calculator",
+      "name": "test_calculation_and_clear",
+      "time": "1.724"
+    },
+    {
+      "classname": "tests.ui.test_calculator",
+      "name": "test_invalid_then_retry",
+      "time": "0.505"
+    },
+    {
+      "classname": "tests.ui.test_calculator",
+      "name": "test_network_then_retry",
+      "time": "0.519"
+    },
+    {
+      "classname": "tests.ui.test_calculator",
+      "name": "test_responsive_keyboard[UI-NARROW]",
+      "time": "0.387"
+    },
+    {
+      "classname": "tests.ui.test_calculator",
+      "name": "test_responsive_keyboard[UI-WIDE]",
+      "time": "0.396"
+    },
+    {
+      "classname": "tests.ui.test_calculator",
+      "name": "test_pending",
+      "time": "0.457"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_add[ADD-01]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_add[ADD-02]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_add[ADD-03]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_add[ADD-04]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_add[ADD-05]",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_add[ADD-06]",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_add[ADD-07]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_subtract[SUB-01]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_subtract[SUB-02]",
+      "time": "0.002"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_subtract[SUB-03]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_subtract[SUB-04]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_subtract[SUB-05]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_subtract[SUB-06]",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_subtract[SUB-07]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_invalid_operand[INV-01]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_invalid_operand[INV-02]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_invalid_operand[INV-03]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_invalid_operand[INV-04]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_invalid_operand[INV-05]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_invalid_operand[INV-06]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_invalid_operand[INV-07]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_invalid_operand[INV-08]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_invalid_operand[INV-09]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_invalid_operand[INV-10]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_invalid_operand[INV-11]",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_invalid_operand[INV-12]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_invalid_operand[INV-13]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_additional_invalid[ 1]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_additional_invalid[1 ]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_additional_invalid[1\\n]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_additional_invalid[1]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_additional_invalid[None]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_additional_invalid[]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_additional_invalid[-]",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_decimal_context",
+      "time": "0.000"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_format_result[-0.000000-0]",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_format_result[000123.4500-123.45]",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_format_result[1000-1000]",
+      "time": "0.001"
+    },
+    {
+      "classname": "tests.unit.test_domain",
+      "name": "test_format_result[-2.000--2]",
+      "time": "0.253"
+    }
+  ],
+  "docker": {
+    "image": "calculator:0.1.0",
+    "id": "sha256:829e84ba0d77a3a5aaa2cd9b287606c4bb77d213f59ecf84671599f097c30b17",
+    "health": "healthy",
+    "uid": 10001,
+    "add": "0.3",
+    "subtract": "-5",
+    "invalid": 422,
+    "assets": [
+      "index-yFf2jx-b.js",
+      "index-DPAnV24a.css"
+    ]
+  },
+  "trace": {
+    "nodes": 171,
+    "relations": 449
+  },
+  "actions": "NOT RUN"
+}
