@@ -1,0 +1,48 @@
+[project]
+site_name = "Calculator — документация"
+site_description = "Эталон sdlc-platform: BA, ARCH, SA, QA и документация продукта"
+site_url = "https://DmitryKhilko.github.io/calculator/"
+repo_url = "https://github.com/DmitryKhilko/calculator"
+docs_dir = "docs"
+site_dir = "site"
+nav = [
+  {"Главная" = "index.md"},
+  {"Бизнес-контекст" = [
+    "requirements/business-context/product-brief.md",
+    "requirements/business-context/business-requirements.md",
+    "requirements/business-context/feature-catalog.md",
+    "requirements/business-context/glossary.md",
+    "requirements/business-context/applicability.md"
+  ]},
+  {"Глобальные требования" = [
+    "requirements/global/non-functional-and-system.md",
+    "requirements/global/data-requirements.md",
+    "requirements/global/api-requirements.md"
+  ]},
+  {"Архитектура" = ["architecture/architecture.md", "architecture/decisions.md"]},
+  {"Системные требования" = [
+    "requirements/features/calc/system-requirements.md",
+    "requirements/features/calc/data-requirements.md",
+    "requirements/features/calc/api-requirements.md",
+    "requirements/features/calc/ui-requirements.md"
+  ]},
+  {"Качество" = ["quality/acceptance-index.md", "quality/verification-report.md"]},
+  {"Стандарты" = [
+    "standards/standards.md",
+    "standards/traceability.md",
+    {"Шаблоны" = [
+      "standards/templates/product-brief.md",
+      "standards/templates/requirement.md",
+      "standards/templates/architecture.md",
+      "standards/templates/acceptance.md",
+      "standards/templates/code-and-test.md",
+      "standards/templates/publication-and-operations.md"
+    ]}
+  ]},
+  {"Заказчику" = "customer/acceptance.md"},
+  {"Пользователю" = "user/user-guide.md"},
+  {"Эксплуатация" = "operations/deployment.md"}
+]
+[project.theme]
+language = "ru"
+variant = "modern"

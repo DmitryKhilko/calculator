@@ -1,0 +1,3594 @@
+{
+  "schema": "calculator-trace-0.1",
+  "status": "Ready-candidate",
+  "normalization": "LF; one final LF",
+  "nodes": {
+    "AC-CALC-001": {
+      "kind": "acceptance",
+      "path": "docs/requirements/features/calc/acceptance.feature",
+      "sha256": "c8a6a6c319ad5bcf5edacee28db48a62d86a3e14d46a1118b0b04acc8b756f29",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:docs/requirements/features/calc/acceptance.feature"
+        },
+        {
+          "type": "traces",
+          "target": "AR-CALC-001"
+        },
+        {
+          "type": "traces",
+          "target": "BR-002"
+        },
+        {
+          "type": "traces",
+          "target": "DR-001"
+        },
+        {
+          "type": "traces",
+          "target": "DR-CALC-001"
+        },
+        {
+          "type": "traces",
+          "target": "DR-CALC-002"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-002"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-004"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-002"
+        }
+      ],
+      "source_hashes": {
+        "file:docs/requirements/features/calc/acceptance.feature": "a978ab01eeb6d1f7de2f588966430c058d9bb1f1e906add5448124898ca8d436",
+        "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
+        "BR-002": "54b3e737f1e9fc6a7361d330c5ef9f88aed3340825071b8651711d5555f0eaf6",
+        "DR-001": "7d57f9f8fac7347d1dd06755b7cbe936b5a485255a53439e6a303203dd5c2f43",
+        "DR-CALC-001": "1a8c1d8da8a723134cbecb580e130a057d89e77955c0b6a4f5d90e88444b3e10",
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29"
+      }
+    },
+    "AC-CALC-002": {
+      "kind": "acceptance",
+      "path": "docs/requirements/features/calc/acceptance.feature",
+      "sha256": "8ef0c6cb35d68b699e4152b11679594888692ff97332413afd35df2a8f73271b",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:docs/requirements/features/calc/acceptance.feature"
+        },
+        {
+          "type": "traces",
+          "target": "AR-CALC-001"
+        },
+        {
+          "type": "traces",
+          "target": "CON-001"
+        },
+        {
+          "type": "traces",
+          "target": "DR-CALC-001"
+        },
+        {
+          "type": "traces",
+          "target": "DR-CALC-002"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-002"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-004"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-002"
+        }
+      ],
+      "source_hashes": {
+        "file:docs/requirements/features/calc/acceptance.feature": "a978ab01eeb6d1f7de2f588966430c058d9bb1f1e906add5448124898ca8d436",
+        "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
+        "CON-001": "eedc25fe9165dbeb3dfa9091f21b0342fde3626ecd0651ab2af930f23b117832",
+        "DR-CALC-001": "1a8c1d8da8a723134cbecb580e130a057d89e77955c0b6a4f5d90e88444b3e10",
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29"
+      }
+    },
+    "AC-CALC-003": {
+      "kind": "acceptance",
+      "path": "docs/requirements/features/calc/acceptance.feature",
+      "sha256": "5e69ea69983c2b39257c29e4eec1dcc6b81b576a95cb606349be0e6a337ead5e",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:docs/requirements/features/calc/acceptance.feature"
+        },
+        {
+          "type": "traces",
+          "target": "BR-003"
+        },
+        {
+          "type": "traces",
+          "target": "CON-002"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-001"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-003"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-ADD-001"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-SUB-001"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-003"
+        },
+        {
+          "type": "traces",
+          "target": "UI-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "file:docs/requirements/features/calc/acceptance.feature": "a978ab01eeb6d1f7de2f588966430c058d9bb1f1e906add5448124898ca8d436",
+        "BR-003": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea",
+        "CON-002": "8bab127f7d30742a8422b47039a74dda056179e16b3d4efadbf251a2dca76ef0",
+        "FR-CALC-001": "2de8a6921a8add129ad3aa16c18f8a7b99ce697de5842f558e50aa155f416f23",
+        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-ADD-001": "863a19b079823919463b37403f841ee6129516e0e37065cd562c446fd6aa5d58",
+        "FR-CALC-SUB-001": "37ea680d3ef543e17e9d17a6934f143fd246481e8695797d9bb9f1c3f9b92b9b",
+        "NFR-003": "be897d5b7ce845c1b200863718102b5a3499854c80ebbee758eb12755c6c32c4",
+        "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
+      }
+    },
+    "AC-CALC-004": {
+      "kind": "acceptance",
+      "path": "docs/requirements/features/calc/acceptance.feature",
+      "sha256": "ce7d6b6fe872b0a10ca3df3a923c3d360fef2916836fad876df949f7bd2feece",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:docs/requirements/features/calc/acceptance.feature"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-002"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-003"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-004"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-002"
+        },
+        {
+          "type": "traces",
+          "target": "UI-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "file:docs/requirements/features/calc/acceptance.feature": "a978ab01eeb6d1f7de2f588966430c058d9bb1f1e906add5448124898ca8d436",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
+        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29",
+        "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
+      }
+    },
+    "AC-CALC-005": {
+      "kind": "acceptance",
+      "path": "docs/requirements/features/calc/acceptance.feature",
+      "sha256": "dc8aae572831c3ebe38c98688affda8a9286839f318188313dc02bc86bd62fd4",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:docs/requirements/features/calc/acceptance.feature"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-004"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-005"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-002"
+        },
+        {
+          "type": "traces",
+          "target": "UI-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "file:docs/requirements/features/calc/acceptance.feature": "a978ab01eeb6d1f7de2f588966430c058d9bb1f1e906add5448124898ca8d436",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
+        "FR-CALC-005": "142c5a84ff02c64a8eee372bdc2354450a51a4338854a7aa5f09c0dff2d09896",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29",
+        "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
+      }
+    },
+    "AC-CALC-006": {
+      "kind": "acceptance",
+      "path": "docs/requirements/features/calc/acceptance.feature",
+      "sha256": "d06692926319c1376dfc00c6701001630c9ea86183704b8bd0f3398acbb7b2ed",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:docs/requirements/features/calc/acceptance.feature"
+        },
+        {
+          "type": "traces",
+          "target": "CON-002"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-001"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-001"
+        },
+        {
+          "type": "traces",
+          "target": "UI-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "file:docs/requirements/features/calc/acceptance.feature": "a978ab01eeb6d1f7de2f588966430c058d9bb1f1e906add5448124898ca8d436",
+        "CON-002": "8bab127f7d30742a8422b47039a74dda056179e16b3d4efadbf251a2dca76ef0",
+        "FR-CALC-001": "2de8a6921a8add129ad3aa16c18f8a7b99ce697de5842f558e50aa155f416f23",
+        "NFR-001": "d5c2d625ca2d3842bb3a196117571f936a888625be822e558f4f7059d637e50e",
+        "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
+      }
+    },
+    "AC-CALC-007": {
+      "kind": "acceptance",
+      "path": "docs/requirements/features/calc/acceptance.feature",
+      "sha256": "1f0be1bab4af0a3aba0f5e58479dcf447de9b6bf4ce1ae4326ce21505ef94041",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:docs/requirements/features/calc/acceptance.feature"
+        },
+        {
+          "type": "traces",
+          "target": "AR-001"
+        },
+        {
+          "type": "traces",
+          "target": "AR-CALC-001"
+        },
+        {
+          "type": "traces",
+          "target": "BR-005"
+        },
+        {
+          "type": "traces",
+          "target": "CON-004"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-003"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-005"
+        }
+      ],
+      "source_hashes": {
+        "file:docs/requirements/features/calc/acceptance.feature": "a978ab01eeb6d1f7de2f588966430c058d9bb1f1e906add5448124898ca8d436",
+        "AR-001": "b5358ad8875f3eb22417b6b656eae6ed84bc2bf170f04594835facb4300d9411",
+        "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
+        "BR-005": "89b325844e797a8cfc93a99d96ba9af0bea9e123007ac6cea18c6a0ba6980cad",
+        "CON-004": "436234b8ce418f4ff737d4b126beb8ec56fdba15c5c9379ef3f72aaea1657515",
+        "NFR-003": "be897d5b7ce845c1b200863718102b5a3499854c80ebbee758eb12755c6c32c4",
+        "NFR-005": "d6645aae85f5468215faed3c5173c57e0c1d45a4da952823f276c43574fc2a16"
+      }
+    },
+    "AC-CALC-008": {
+      "kind": "acceptance",
+      "path": "docs/requirements/features/calc/acceptance.feature",
+      "sha256": "c8bce33f9229c251efd918e8a41db3dc1c50d2ac5c166a3f71b352f66dbfffe5",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:docs/requirements/features/calc/acceptance.feature"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-003"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-005"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-002"
+        },
+        {
+          "type": "traces",
+          "target": "UI-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "file:docs/requirements/features/calc/acceptance.feature": "a978ab01eeb6d1f7de2f588966430c058d9bb1f1e906add5448124898ca8d436",
+        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-005": "142c5a84ff02c64a8eee372bdc2354450a51a4338854a7aa5f09c0dff2d09896",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29",
+        "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
+      }
+    },
+    "AC-CALC-ADD-001": {
+      "kind": "acceptance",
+      "path": "docs/requirements/features/calc/add.feature",
+      "sha256": "9e0cdcd05e45553bffeec69a8517062e2903eaf6076f32fbc811801660adc0fb",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:docs/requirements/features/calc/add.feature"
+        },
+        {
+          "type": "traces",
+          "target": "ADR-002"
+        },
+        {
+          "type": "traces",
+          "target": "AR-CALC-001"
+        },
+        {
+          "type": "traces",
+          "target": "BR-001"
+        },
+        {
+          "type": "traces",
+          "target": "BR-003"
+        },
+        {
+          "type": "traces",
+          "target": "DR-001"
+        },
+        {
+          "type": "traces",
+          "target": "DR-002"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-ADD-001"
+        },
+        {
+          "type": "traces",
+          "target": "SF-CALC-ADD"
+        }
+      ],
+      "source_hashes": {
+        "file:docs/requirements/features/calc/add.feature": "60e119ae81222c936ddafd0e0b67cd8e47fcab4e38762b770e9990da5c630613",
+        "ADR-002": "63638089ba634236f4a91d0af081e5f3748a080c9d3a292fecf6efc8d8a6f8bb",
+        "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
+        "BR-001": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06",
+        "BR-003": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea",
+        "DR-001": "7d57f9f8fac7347d1dd06755b7cbe936b5a485255a53439e6a303203dd5c2f43",
+        "DR-002": "e0975531c0479031d28db481806da422fbfc9e0ff5750a44ed36c19a60a07578",
+        "FR-CALC-ADD-001": "863a19b079823919463b37403f841ee6129516e0e37065cd562c446fd6aa5d58",
+        "SF-CALC-ADD": "dd3e9e5f48ada4efa7d4f94c30547858b8abfaea31b8ef53bd34e5d6b9a1eeb3"
+      }
+    },
+    "AC-CALC-SUB-001": {
+      "kind": "acceptance",
+      "path": "docs/requirements/features/calc/subtract.feature",
+      "sha256": "192bb64b537e2ddf8c3671f740ce6fea2dd0ef331b85bea487a479866e7b9a8e",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:docs/requirements/features/calc/subtract.feature"
+        },
+        {
+          "type": "traces",
+          "target": "ADR-002"
+        },
+        {
+          "type": "traces",
+          "target": "AR-CALC-001"
+        },
+        {
+          "type": "traces",
+          "target": "BR-001"
+        },
+        {
+          "type": "traces",
+          "target": "BR-003"
+        },
+        {
+          "type": "traces",
+          "target": "BR-004"
+        },
+        {
+          "type": "traces",
+          "target": "DR-001"
+        },
+        {
+          "type": "traces",
+          "target": "DR-002"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-SUB-001"
+        },
+        {
+          "type": "traces",
+          "target": "SF-CALC-SUB"
+        }
+      ],
+      "source_hashes": {
+        "file:docs/requirements/features/calc/subtract.feature": "d053d715b894660a2fa4c16756c7ef92810056996925240dc74477c36245f52c",
+        "ADR-002": "63638089ba634236f4a91d0af081e5f3748a080c9d3a292fecf6efc8d8a6f8bb",
+        "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
+        "BR-001": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06",
+        "BR-003": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea",
+        "BR-004": "434a346367c527fbf705516ca83bde5430ee762c2ff3035fe4fb97d93b30ee50",
+        "DR-001": "7d57f9f8fac7347d1dd06755b7cbe936b5a485255a53439e6a303203dd5c2f43",
+        "DR-002": "e0975531c0479031d28db481806da422fbfc9e0ff5750a44ed36c19a60a07578",
+        "FR-CALC-SUB-001": "37ea680d3ef543e17e9d17a6934f143fd246481e8695797d9bb9f1c3f9b92b9b",
+        "SF-CALC-SUB": "fa90fba1dc78788e3910f441a6cbd026c1a651fceab57eb6682c3c1b84a325a6"
+      }
+    },
+    "ADR-001": {
+      "kind": "requirement",
+      "path": "docs/architecture/decisions.md",
+      "sha256": "6cdcdcc8ed0cbc7210881111698339039124e965d62584b1578f5e840bf315d2",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "AR-CALC-001"
+        },
+        {
+          "type": "traces",
+          "target": "CON-003"
+        },
+        {
+          "type": "traces",
+          "target": "CON-004"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-004"
+        }
+      ],
+      "source_hashes": {
+        "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
+        "CON-003": "6e7b9bfdf321b91367bd739bc25475d07dd28b4ed264f7ce033f791cb376464e",
+        "CON-004": "436234b8ce418f4ff737d4b126beb8ec56fdba15c5c9379ef3f72aaea1657515",
+        "NFR-004": "c196bc9fa658e2caed2ebc209402617bcd48008d720546cbadd9cbb53ee68bab"
+      }
+    },
+    "ADR-002": {
+      "kind": "requirement",
+      "path": "docs/architecture/decisions.md",
+      "sha256": "63638089ba634236f4a91d0af081e5f3748a080c9d3a292fecf6efc8d8a6f8bb",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BR-001"
+        },
+        {
+          "type": "traces",
+          "target": "BR-002"
+        },
+        {
+          "type": "traces",
+          "target": "BR-003"
+        },
+        {
+          "type": "traces",
+          "target": "DR-001"
+        },
+        {
+          "type": "traces",
+          "target": "DR-002"
+        }
+      ],
+      "source_hashes": {
+        "BR-001": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06",
+        "BR-002": "54b3e737f1e9fc6a7361d330c5ef9f88aed3340825071b8651711d5555f0eaf6",
+        "BR-003": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea",
+        "DR-001": "7d57f9f8fac7347d1dd06755b7cbe936b5a485255a53439e6a303203dd5c2f43",
+        "DR-002": "e0975531c0479031d28db481806da422fbfc9e0ff5750a44ed36c19a60a07578"
+      }
+    },
+    "ADR-003": {
+      "kind": "requirement",
+      "path": "docs/architecture/decisions.md",
+      "sha256": "07d23a35e935a2bbdfcbc7b2e1ba50b92e99f786fcef813a1ed820a089a42d64",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "CON-003"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-004"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-005"
+        },
+        {
+          "type": "traces",
+          "target": "SR-001"
+        }
+      ],
+      "source_hashes": {
+        "CON-003": "6e7b9bfdf321b91367bd739bc25475d07dd28b4ed264f7ce033f791cb376464e",
+        "NFR-004": "c196bc9fa658e2caed2ebc209402617bcd48008d720546cbadd9cbb53ee68bab",
+        "NFR-005": "d6645aae85f5468215faed3c5173c57e0c1d45a4da952823f276c43574fc2a16",
+        "SR-001": "68e861649e38be35414be15083cff9d39ca6a76e9c2176f61610887ad3f4c2d8"
+      }
+    },
+    "ADR-004": {
+      "kind": "requirement",
+      "path": "docs/architecture/decisions.md",
+      "sha256": "4d0d9637e9b0f2f25587c58390c19d772cafe52cebe92d9291d55987cd94f54a",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BG-003"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-006"
+        }
+      ],
+      "source_hashes": {
+        "BG-003": "896d01cbe1002c9193e4e3e79fb01498a1d025b20dbf004a2df8eebafad4236f",
+        "NFR-006": "f126e453186f3590c90406f3b57b9b32eec9ea46ecf20bde402817e2bbd858bb"
+      }
+    },
+    "ADR-005": {
+      "kind": "requirement",
+      "path": "docs/architecture/decisions.md",
+      "sha256": "3930815acfa394f9f609c23ab1aafdf8c08345ecb5eb8303a7887a6de962232a",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "DR-CALC-002"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-002"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-003"
+        }
+      ],
+      "source_hashes": {
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29",
+        "NFR-003": "be897d5b7ce845c1b200863718102b5a3499854c80ebbee758eb12755c6c32c4"
+      }
+    },
+    "AR-001": {
+      "kind": "requirement",
+      "path": "docs/requirements/global/api-requirements.md",
+      "sha256": "b5358ad8875f3eb22417b6b656eae6ed84bc2bf170f04594835facb4300d9411",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "NFR-003"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-005"
+        }
+      ],
+      "source_hashes": {
+        "NFR-003": "be897d5b7ce845c1b200863718102b5a3499854c80ebbee758eb12755c6c32c4",
+        "NFR-005": "d6645aae85f5468215faed3c5173c57e0c1d45a4da952823f276c43574fc2a16"
+      }
+    },
+    "AR-CALC-001": {
+      "kind": "requirement",
+      "path": "docs/requirements/features/calc/api-requirements.md",
+      "sha256": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BR-005"
+        },
+        {
+          "type": "traces",
+          "target": "DR-CALC-001"
+        },
+        {
+          "type": "traces",
+          "target": "DR-CALC-002"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-002"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-ADD-001"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-SUB-001"
+        }
+      ],
+      "source_hashes": {
+        "BR-005": "89b325844e797a8cfc93a99d96ba9af0bea9e123007ac6cea18c6a0ba6980cad",
+        "DR-CALC-001": "1a8c1d8da8a723134cbecb580e130a057d89e77955c0b6a4f5d90e88444b3e10",
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
+        "FR-CALC-ADD-001": "863a19b079823919463b37403f841ee6129516e0e37065cd562c446fd6aa5d58",
+        "FR-CALC-SUB-001": "37ea680d3ef543e17e9d17a6934f143fd246481e8695797d9bb9f1c3f9b92b9b"
+      }
+    },
+    "BG-001": {
+      "kind": "requirement",
+      "path": "docs/requirements/business-context/business-requirements.md",
+      "sha256": "cbae77127f5b2513ef7342da4fd7e4a4ad3ceaf677a8e0b57439a4c68d5140a5",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "BG-002": {
+      "kind": "requirement",
+      "path": "docs/requirements/business-context/business-requirements.md",
+      "sha256": "9e43b87486d5befece8b0b79f05fd674a1d9265bc755635072ad69fa7a52f756",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "BG-003": {
+      "kind": "requirement",
+      "path": "docs/requirements/business-context/business-requirements.md",
+      "sha256": "896d01cbe1002c9193e4e3e79fb01498a1d025b20dbf004a2df8eebafad4236f",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "BR-001": {
+      "kind": "requirement",
+      "path": "docs/requirements/business-context/business-requirements.md",
+      "sha256": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BG-001"
+        }
+      ],
+      "source_hashes": {
+        "BG-001": "cbae77127f5b2513ef7342da4fd7e4a4ad3ceaf677a8e0b57439a4c68d5140a5"
+      }
+    },
+    "BR-002": {
+      "kind": "requirement",
+      "path": "docs/requirements/business-context/business-requirements.md",
+      "sha256": "54b3e737f1e9fc6a7361d330c5ef9f88aed3340825071b8651711d5555f0eaf6",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BG-001"
+        }
+      ],
+      "source_hashes": {
+        "BG-001": "cbae77127f5b2513ef7342da4fd7e4a4ad3ceaf677a8e0b57439a4c68d5140a5"
+      }
+    },
+    "BR-003": {
+      "kind": "requirement",
+      "path": "docs/requirements/business-context/business-requirements.md",
+      "sha256": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BR-001"
+        }
+      ],
+      "source_hashes": {
+        "BR-001": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06"
+      }
+    },
+    "BR-004": {
+      "kind": "requirement",
+      "path": "docs/requirements/business-context/business-requirements.md",
+      "sha256": "434a346367c527fbf705516ca83bde5430ee762c2ff3035fe4fb97d93b30ee50",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BG-001"
+        }
+      ],
+      "source_hashes": {
+        "BG-001": "cbae77127f5b2513ef7342da4fd7e4a4ad3ceaf677a8e0b57439a4c68d5140a5"
+      }
+    },
+    "BR-005": {
+      "kind": "requirement",
+      "path": "docs/requirements/business-context/business-requirements.md",
+      "sha256": "89b325844e797a8cfc93a99d96ba9af0bea9e123007ac6cea18c6a0ba6980cad",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BG-001"
+        },
+        {
+          "type": "traces",
+          "target": "CON-004"
+        }
+      ],
+      "source_hashes": {
+        "BG-001": "cbae77127f5b2513ef7342da4fd7e4a4ad3ceaf677a8e0b57439a4c68d5140a5",
+        "CON-004": "436234b8ce418f4ff737d4b126beb8ec56fdba15c5c9379ef3f72aaea1657515"
+      }
+    },
+    "CON-001": {
+      "kind": "requirement",
+      "path": "docs/requirements/business-context/business-requirements.md",
+      "sha256": "eedc25fe9165dbeb3dfa9091f21b0342fde3626ecd0651ab2af930f23b117832",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BG-001"
+        }
+      ],
+      "source_hashes": {
+        "BG-001": "cbae77127f5b2513ef7342da4fd7e4a4ad3ceaf677a8e0b57439a4c68d5140a5"
+      }
+    },
+    "CON-002": {
+      "kind": "requirement",
+      "path": "docs/requirements/business-context/business-requirements.md",
+      "sha256": "8bab127f7d30742a8422b47039a74dda056179e16b3d4efadbf251a2dca76ef0",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BG-002"
+        }
+      ],
+      "source_hashes": {
+        "BG-002": "9e43b87486d5befece8b0b79f05fd674a1d9265bc755635072ad69fa7a52f756"
+      }
+    },
+    "CON-003": {
+      "kind": "requirement",
+      "path": "docs/requirements/business-context/business-requirements.md",
+      "sha256": "6e7b9bfdf321b91367bd739bc25475d07dd28b4ed264f7ce033f791cb376464e",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BG-003"
+        }
+      ],
+      "source_hashes": {
+        "BG-003": "896d01cbe1002c9193e4e3e79fb01498a1d025b20dbf004a2df8eebafad4236f"
+      }
+    },
+    "CON-004": {
+      "kind": "requirement",
+      "path": "docs/requirements/business-context/business-requirements.md",
+      "sha256": "436234b8ce418f4ff737d4b126beb8ec56fdba15c5c9379ef3f72aaea1657515",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BG-002"
+        }
+      ],
+      "source_hashes": {
+        "BG-002": "9e43b87486d5befece8b0b79f05fd674a1d9265bc755635072ad69fa7a52f756"
+      }
+    },
+    "DR-001": {
+      "kind": "requirement",
+      "path": "docs/requirements/global/data-requirements.md",
+      "sha256": "7d57f9f8fac7347d1dd06755b7cbe936b5a485255a53439e6a303203dd5c2f43",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BR-002"
+        }
+      ],
+      "source_hashes": {
+        "BR-002": "54b3e737f1e9fc6a7361d330c5ef9f88aed3340825071b8651711d5555f0eaf6"
+      }
+    },
+    "DR-002": {
+      "kind": "requirement",
+      "path": "docs/requirements/global/data-requirements.md",
+      "sha256": "e0975531c0479031d28db481806da422fbfc9e0ff5750a44ed36c19a60a07578",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BR-001"
+        },
+        {
+          "type": "traces",
+          "target": "BR-003"
+        }
+      ],
+      "source_hashes": {
+        "BR-001": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06",
+        "BR-003": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea"
+      }
+    },
+    "DR-CALC-001": {
+      "kind": "requirement",
+      "path": "docs/requirements/features/calc/data-requirements.md",
+      "sha256": "1a8c1d8da8a723134cbecb580e130a057d89e77955c0b6a4f5d90e88444b3e10",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "CON-001"
+        },
+        {
+          "type": "traces",
+          "target": "DR-001"
+        }
+      ],
+      "source_hashes": {
+        "CON-001": "eedc25fe9165dbeb3dfa9091f21b0342fde3626ecd0651ab2af930f23b117832",
+        "DR-001": "7d57f9f8fac7347d1dd06755b7cbe936b5a485255a53439e6a303203dd5c2f43"
+      }
+    },
+    "DR-CALC-002": {
+      "kind": "requirement",
+      "path": "docs/requirements/features/calc/data-requirements.md",
+      "sha256": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "DR-002"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-002"
+        }
+      ],
+      "source_hashes": {
+        "DR-002": "e0975531c0479031d28db481806da422fbfc9e0ff5750a44ed36c19a60a07578",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29"
+      }
+    },
+    "F-CALC": {
+      "kind": "requirement",
+      "path": "docs/requirements/business-context/feature-catalog.md",
+      "sha256": "e257f7d9cd97777347ce67fa753ea67a6bdda9d546bffac282df044de02a4de2",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BG-001"
+        },
+        {
+          "type": "traces",
+          "target": "BG-002"
+        },
+        {
+          "type": "traces",
+          "target": "BR-001"
+        },
+        {
+          "type": "traces",
+          "target": "BR-002"
+        },
+        {
+          "type": "traces",
+          "target": "BR-003"
+        },
+        {
+          "type": "traces",
+          "target": "BR-004"
+        },
+        {
+          "type": "traces",
+          "target": "BR-005"
+        },
+        {
+          "type": "traces",
+          "target": "CON-001"
+        }
+      ],
+      "source_hashes": {
+        "BG-001": "cbae77127f5b2513ef7342da4fd7e4a4ad3ceaf677a8e0b57439a4c68d5140a5",
+        "BG-002": "9e43b87486d5befece8b0b79f05fd674a1d9265bc755635072ad69fa7a52f756",
+        "BR-001": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06",
+        "BR-002": "54b3e737f1e9fc6a7361d330c5ef9f88aed3340825071b8651711d5555f0eaf6",
+        "BR-003": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea",
+        "BR-004": "434a346367c527fbf705516ca83bde5430ee762c2ff3035fe4fb97d93b30ee50",
+        "BR-005": "89b325844e797a8cfc93a99d96ba9af0bea9e123007ac6cea18c6a0ba6980cad",
+        "CON-001": "eedc25fe9165dbeb3dfa9091f21b0342fde3626ecd0651ab2af930f23b117832"
+      }
+    },
+    "FR-CALC-001": {
+      "kind": "requirement",
+      "path": "docs/requirements/features/calc/system-requirements.md",
+      "sha256": "2de8a6921a8add129ad3aa16c18f8a7b99ce697de5842f558e50aa155f416f23",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BR-002"
+        },
+        {
+          "type": "traces",
+          "target": "CON-001"
+        },
+        {
+          "type": "traces",
+          "target": "CON-002"
+        },
+        {
+          "type": "traces",
+          "target": "UC-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "BR-002": "54b3e737f1e9fc6a7361d330c5ef9f88aed3340825071b8651711d5555f0eaf6",
+        "CON-001": "eedc25fe9165dbeb3dfa9091f21b0342fde3626ecd0651ab2af930f23b117832",
+        "CON-002": "8bab127f7d30742a8422b47039a74dda056179e16b3d4efadbf251a2dca76ef0",
+        "UC-CALC-001": "e4f887331cee0afa30c1a8485f8784230eb6b881a37a1211d6b52a017a1b2d33"
+      }
+    },
+    "FR-CALC-002": {
+      "kind": "requirement",
+      "path": "docs/requirements/features/calc/system-requirements.md",
+      "sha256": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BR-002"
+        },
+        {
+          "type": "traces",
+          "target": "CON-001"
+        },
+        {
+          "type": "traces",
+          "target": "DR-001"
+        },
+        {
+          "type": "traces",
+          "target": "DR-CALC-001"
+        },
+        {
+          "type": "traces",
+          "target": "DR-CALC-002"
+        },
+        {
+          "type": "traces",
+          "target": "F-CALC"
+        }
+      ],
+      "source_hashes": {
+        "BR-002": "54b3e737f1e9fc6a7361d330c5ef9f88aed3340825071b8651711d5555f0eaf6",
+        "CON-001": "eedc25fe9165dbeb3dfa9091f21b0342fde3626ecd0651ab2af930f23b117832",
+        "DR-001": "7d57f9f8fac7347d1dd06755b7cbe936b5a485255a53439e6a303203dd5c2f43",
+        "DR-CALC-001": "1a8c1d8da8a723134cbecb580e130a057d89e77955c0b6a4f5d90e88444b3e10",
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+        "F-CALC": "e257f7d9cd97777347ce67fa753ea67a6bdda9d546bffac282df044de02a4de2"
+      }
+    },
+    "FR-CALC-003": {
+      "kind": "requirement",
+      "path": "docs/requirements/features/calc/system-requirements.md",
+      "sha256": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BR-003"
+        },
+        {
+          "type": "traces",
+          "target": "CON-002"
+        },
+        {
+          "type": "traces",
+          "target": "UC-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "BR-003": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea",
+        "CON-002": "8bab127f7d30742a8422b47039a74dda056179e16b3d4efadbf251a2dca76ef0",
+        "UC-CALC-001": "e4f887331cee0afa30c1a8485f8784230eb6b881a37a1211d6b52a017a1b2d33"
+      }
+    },
+    "FR-CALC-004": {
+      "kind": "requirement",
+      "path": "docs/requirements/features/calc/system-requirements.md",
+      "sha256": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "DR-CALC-002"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-002"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-002"
+        }
+      ],
+      "source_hashes": {
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29"
+      }
+    },
+    "FR-CALC-005": {
+      "kind": "requirement",
+      "path": "docs/requirements/features/calc/system-requirements.md",
+      "sha256": "142c5a84ff02c64a8eee372bdc2354450a51a4338854a7aa5f09c0dff2d09896",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BR-005"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-002"
+        },
+        {
+          "type": "traces",
+          "target": "UC-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "BR-005": "89b325844e797a8cfc93a99d96ba9af0bea9e123007ac6cea18c6a0ba6980cad",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29",
+        "UC-CALC-001": "e4f887331cee0afa30c1a8485f8784230eb6b881a37a1211d6b52a017a1b2d33"
+      }
+    },
+    "FR-CALC-ADD-001": {
+      "kind": "requirement",
+      "path": "docs/requirements/features/calc/system-requirements.md",
+      "sha256": "863a19b079823919463b37403f841ee6129516e0e37065cd562c446fd6aa5d58",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BR-001"
+        },
+        {
+          "type": "traces",
+          "target": "BR-003"
+        },
+        {
+          "type": "traces",
+          "target": "DR-001"
+        },
+        {
+          "type": "traces",
+          "target": "DR-002"
+        },
+        {
+          "type": "traces",
+          "target": "SF-CALC-ADD"
+        }
+      ],
+      "source_hashes": {
+        "BR-001": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06",
+        "BR-003": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea",
+        "DR-001": "7d57f9f8fac7347d1dd06755b7cbe936b5a485255a53439e6a303203dd5c2f43",
+        "DR-002": "e0975531c0479031d28db481806da422fbfc9e0ff5750a44ed36c19a60a07578",
+        "SF-CALC-ADD": "dd3e9e5f48ada4efa7d4f94c30547858b8abfaea31b8ef53bd34e5d6b9a1eeb3"
+      }
+    },
+    "FR-CALC-SUB-001": {
+      "kind": "requirement",
+      "path": "docs/requirements/features/calc/system-requirements.md",
+      "sha256": "37ea680d3ef543e17e9d17a6934f143fd246481e8695797d9bb9f1c3f9b92b9b",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BR-001"
+        },
+        {
+          "type": "traces",
+          "target": "BR-003"
+        },
+        {
+          "type": "traces",
+          "target": "BR-004"
+        },
+        {
+          "type": "traces",
+          "target": "DR-001"
+        },
+        {
+          "type": "traces",
+          "target": "DR-002"
+        },
+        {
+          "type": "traces",
+          "target": "SF-CALC-SUB"
+        }
+      ],
+      "source_hashes": {
+        "BR-001": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06",
+        "BR-003": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea",
+        "BR-004": "434a346367c527fbf705516ca83bde5430ee762c2ff3035fe4fb97d93b30ee50",
+        "DR-001": "7d57f9f8fac7347d1dd06755b7cbe936b5a485255a53439e6a303203dd5c2f43",
+        "DR-002": "e0975531c0479031d28db481806da422fbfc9e0ff5750a44ed36c19a60a07578",
+        "SF-CALC-SUB": "fa90fba1dc78788e3910f441a6cbd026c1a651fceab57eb6682c3c1b84a325a6"
+      }
+    },
+    "NFR-001": {
+      "kind": "requirement",
+      "path": "docs/requirements/global/non-functional-and-system.md",
+      "sha256": "d5c2d625ca2d3842bb3a196117571f936a888625be822e558f4f7059d637e50e",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BG-002"
+        },
+        {
+          "type": "traces",
+          "target": "CON-002"
+        }
+      ],
+      "source_hashes": {
+        "BG-002": "9e43b87486d5befece8b0b79f05fd674a1d9265bc755635072ad69fa7a52f756",
+        "CON-002": "8bab127f7d30742a8422b47039a74dda056179e16b3d4efadbf251a2dca76ef0"
+      }
+    },
+    "NFR-002": {
+      "kind": "requirement",
+      "path": "docs/requirements/global/non-functional-and-system.md",
+      "sha256": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BG-002"
+        },
+        {
+          "type": "traces",
+          "target": "CON-002"
+        }
+      ],
+      "source_hashes": {
+        "BG-002": "9e43b87486d5befece8b0b79f05fd674a1d9265bc755635072ad69fa7a52f756",
+        "CON-002": "8bab127f7d30742a8422b47039a74dda056179e16b3d4efadbf251a2dca76ef0"
+      }
+    },
+    "NFR-003": {
+      "kind": "requirement",
+      "path": "docs/requirements/global/non-functional-and-system.md",
+      "sha256": "be897d5b7ce845c1b200863718102b5a3499854c80ebbee758eb12755c6c32c4",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BR-005"
+        },
+        {
+          "type": "traces",
+          "target": "CON-004"
+        }
+      ],
+      "source_hashes": {
+        "BR-005": "89b325844e797a8cfc93a99d96ba9af0bea9e123007ac6cea18c6a0ba6980cad",
+        "CON-004": "436234b8ce418f4ff737d4b126beb8ec56fdba15c5c9379ef3f72aaea1657515"
+      }
+    },
+    "NFR-004": {
+      "kind": "requirement",
+      "path": "docs/requirements/global/non-functional-and-system.md",
+      "sha256": "c196bc9fa658e2caed2ebc209402617bcd48008d720546cbadd9cbb53ee68bab",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BG-003"
+        },
+        {
+          "type": "traces",
+          "target": "CON-003"
+        }
+      ],
+      "source_hashes": {
+        "BG-003": "896d01cbe1002c9193e4e3e79fb01498a1d025b20dbf004a2df8eebafad4236f",
+        "CON-003": "6e7b9bfdf321b91367bd739bc25475d07dd28b4ed264f7ce033f791cb376464e"
+      }
+    },
+    "NFR-005": {
+      "kind": "requirement",
+      "path": "docs/requirements/global/non-functional-and-system.md",
+      "sha256": "d6645aae85f5468215faed3c5173c57e0c1d45a4da952823f276c43574fc2a16",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BG-003"
+        },
+        {
+          "type": "traces",
+          "target": "CON-004"
+        }
+      ],
+      "source_hashes": {
+        "BG-003": "896d01cbe1002c9193e4e3e79fb01498a1d025b20dbf004a2df8eebafad4236f",
+        "CON-004": "436234b8ce418f4ff737d4b126beb8ec56fdba15c5c9379ef3f72aaea1657515"
+      }
+    },
+    "NFR-006": {
+      "kind": "requirement",
+      "path": "docs/requirements/global/non-functional-and-system.md",
+      "sha256": "f126e453186f3590c90406f3b57b9b32eec9ea46ecf20bde402817e2bbd858bb",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BG-003"
+        }
+      ],
+      "source_hashes": {
+        "BG-003": "896d01cbe1002c9193e4e3e79fb01498a1d025b20dbf004a2df8eebafad4236f"
+      }
+    },
+    "SF-CALC-ADD": {
+      "kind": "requirement",
+      "path": "docs/requirements/business-context/feature-catalog.md",
+      "sha256": "dd3e9e5f48ada4efa7d4f94c30547858b8abfaea31b8ef53bd34e5d6b9a1eeb3",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BR-001"
+        },
+        {
+          "type": "traces",
+          "target": "BR-003"
+        },
+        {
+          "type": "traces",
+          "target": "F-CALC"
+        }
+      ],
+      "source_hashes": {
+        "BR-001": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06",
+        "BR-003": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea",
+        "F-CALC": "e257f7d9cd97777347ce67fa753ea67a6bdda9d546bffac282df044de02a4de2"
+      }
+    },
+    "SF-CALC-SUB": {
+      "kind": "requirement",
+      "path": "docs/requirements/business-context/feature-catalog.md",
+      "sha256": "fa90fba1dc78788e3910f441a6cbd026c1a651fceab57eb6682c3c1b84a325a6",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BR-001"
+        },
+        {
+          "type": "traces",
+          "target": "BR-004"
+        },
+        {
+          "type": "traces",
+          "target": "F-CALC"
+        }
+      ],
+      "source_hashes": {
+        "BR-001": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06",
+        "BR-004": "434a346367c527fbf705516ca83bde5430ee762c2ff3035fe4fb97d93b30ee50",
+        "F-CALC": "e257f7d9cd97777347ce67fa753ea67a6bdda9d546bffac282df044de02a4de2"
+      }
+    },
+    "SR-001": {
+      "kind": "requirement",
+      "path": "docs/requirements/global/non-functional-and-system.md",
+      "sha256": "68e861649e38be35414be15083cff9d39ca6a76e9c2176f61610887ad3f4c2d8",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "CON-003"
+        }
+      ],
+      "source_hashes": {
+        "CON-003": "6e7b9bfdf321b91367bd739bc25475d07dd28b4ed264f7ce033f791cb376464e"
+      }
+    },
+    "UC-CALC-001": {
+      "kind": "requirement",
+      "path": "docs/requirements/features/calc/system-requirements.md",
+      "sha256": "e4f887331cee0afa30c1a8485f8784230eb6b881a37a1211d6b52a017a1b2d33",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "BR-005"
+        },
+        {
+          "type": "traces",
+          "target": "F-CALC"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-002"
+        }
+      ],
+      "source_hashes": {
+        "BR-005": "89b325844e797a8cfc93a99d96ba9af0bea9e123007ac6cea18c6a0ba6980cad",
+        "F-CALC": "e257f7d9cd97777347ce67fa753ea67a6bdda9d546bffac282df044de02a4de2",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29"
+      }
+    },
+    "UI-CALC-001": {
+      "kind": "requirement",
+      "path": "docs/requirements/features/calc/ui-requirements.md",
+      "sha256": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5",
+      "relations": [
+        {
+          "type": "traces",
+          "target": "CON-002"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-001"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-003"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-004"
+        },
+        {
+          "type": "traces",
+          "target": "FR-CALC-005"
+        },
+        {
+          "type": "traces",
+          "target": "NFR-001"
+        }
+      ],
+      "source_hashes": {
+        "CON-002": "8bab127f7d30742a8422b47039a74dda056179e16b3d4efadbf251a2dca76ef0",
+        "FR-CALC-001": "2de8a6921a8add129ad3aa16c18f8a7b99ce697de5842f558e50aa155f416f23",
+        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
+        "FR-CALC-005": "142c5a84ff02c64a8eee372bdc2354450a51a4338854a7aa5f09c0dff2d09896",
+        "NFR-001": "d5c2d625ca2d3842bb3a196117571f936a888625be822e558f4f7059d637e50e"
+      }
+    },
+    "code:contracts.CalculationRequest": {
+      "kind": "code",
+      "path": "src/calculator/contracts.py",
+      "sha256": "e8fef779602e4eaba14c1503a1b08ec7ad8e80fa6189b5beb6ed1c640947602f",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/contracts.py"
+        },
+        {
+          "type": "implements",
+          "target": "DR-001"
+        },
+        {
+          "type": "implements",
+          "target": "DR-CALC-001"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-002"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/contracts.py": "9d5982e130f5b2cc8cc7c2a668a11ee39db2220e8eb0a87af0b2ed2ae70082d2",
+        "DR-001": "7d57f9f8fac7347d1dd06755b7cbe936b5a485255a53439e6a303203dd5c2f43",
+        "DR-CALC-001": "1a8c1d8da8a723134cbecb580e130a057d89e77955c0b6a4f5d90e88444b3e10",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16"
+      }
+    },
+    "code:contracts.CalculationRequest.validate_operand": {
+      "kind": "code",
+      "path": "src/calculator/contracts.py",
+      "sha256": "b2bc608f3d6c850be4e0c9db1e9033c40c6214dd40013257c86bbf4da11a30bf",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/contracts.py"
+        },
+        {
+          "type": "implements",
+          "target": "DR-001"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-002"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/contracts.py": "9d5982e130f5b2cc8cc7c2a668a11ee39db2220e8eb0a87af0b2ed2ae70082d2",
+        "DR-001": "7d57f9f8fac7347d1dd06755b7cbe936b5a485255a53439e6a303203dd5c2f43",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16"
+      }
+    },
+    "code:contracts.CalculationResponse": {
+      "kind": "code",
+      "path": "src/calculator/contracts.py",
+      "sha256": "547134a35660dea4295e546caaefefb02c522c0ce696cd763ae29b3c575b85bc",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/contracts.py"
+        },
+        {
+          "type": "implements",
+          "target": "DR-002"
+        },
+        {
+          "type": "implements",
+          "target": "DR-CALC-002"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/contracts.py": "9d5982e130f5b2cc8cc7c2a668a11ee39db2220e8eb0a87af0b2ed2ae70082d2",
+        "DR-002": "e0975531c0479031d28db481806da422fbfc9e0ff5750a44ed36c19a60a07578",
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058"
+      }
+    },
+    "code:contracts.ErrorDetails": {
+      "kind": "code",
+      "path": "src/calculator/contracts.py",
+      "sha256": "a8a80b73a6137e1a4bd3ed1fd95a0de6322dc5f778eef7cb4e17b6c75ba6e087",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/contracts.py"
+        },
+        {
+          "type": "implements",
+          "target": "DR-CALC-002"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-004"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/contracts.py": "9d5982e130f5b2cc8cc7c2a668a11ee39db2220e8eb0a87af0b2ed2ae70082d2",
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200"
+      }
+    },
+    "code:contracts.ErrorResponse": {
+      "kind": "code",
+      "path": "src/calculator/contracts.py",
+      "sha256": "382944b6f7a37a3d1e821e9a03e460dbb54c1bf3e6b8f603d1a97b11b2627b23",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/contracts.py"
+        },
+        {
+          "type": "implements",
+          "target": "DR-CALC-002"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-004"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/contracts.py": "9d5982e130f5b2cc8cc7c2a668a11ee39db2220e8eb0a87af0b2ed2ae70082d2",
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200"
+      }
+    },
+    "code:contracts.HealthResponse": {
+      "kind": "code",
+      "path": "src/calculator/contracts.py",
+      "sha256": "53e45187ec1abddec27c372b7e6be132e32a0243e23e4d48d464292a85217c62",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/contracts.py"
+        },
+        {
+          "type": "implements",
+          "target": "AR-001"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-005"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/contracts.py": "9d5982e130f5b2cc8cc7c2a668a11ee39db2220e8eb0a87af0b2ed2ae70082d2",
+        "AR-001": "b5358ad8875f3eb22417b6b656eae6ed84bc2bf170f04594835facb4300d9411",
+        "NFR-005": "d6645aae85f5468215faed3c5173c57e0c1d45a4da952823f276c43574fc2a16"
+      }
+    },
+    "code:domain.add": {
+      "kind": "code",
+      "path": "src/calculator/domain.py",
+      "sha256": "df55c60c52192cbfca212cb4cb88da233dfb25e327c2a7c66bbef6c2e50985f2",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/domain.py"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-002"
+        },
+        {
+          "type": "implements",
+          "target": "BR-001"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-ADD-001"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/domain.py": "4446f6db76b4213dbc90796411b3eff8393ba2848022ea7574bf1d992a8397ef",
+        "ADR-002": "63638089ba634236f4a91d0af081e5f3748a080c9d3a292fecf6efc8d8a6f8bb",
+        "BR-001": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06",
+        "FR-CALC-ADD-001": "863a19b079823919463b37403f841ee6129516e0e37065cd562c446fd6aa5d58"
+      }
+    },
+    "code:domain.calculate": {
+      "kind": "code",
+      "path": "src/calculator/domain.py",
+      "sha256": "0c1b93f589b7e0f8880067b54eb3e8eced5694d170486a2b842f60cea99f77f2",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/domain.py"
+        },
+        {
+          "type": "implements",
+          "target": "BR-005"
+        },
+        {
+          "type": "implements",
+          "target": "DR-002"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-ADD-001"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-SUB-001"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/domain.py": "4446f6db76b4213dbc90796411b3eff8393ba2848022ea7574bf1d992a8397ef",
+        "BR-005": "89b325844e797a8cfc93a99d96ba9af0bea9e123007ac6cea18c6a0ba6980cad",
+        "DR-002": "e0975531c0479031d28db481806da422fbfc9e0ff5750a44ed36c19a60a07578",
+        "FR-CALC-ADD-001": "863a19b079823919463b37403f841ee6129516e0e37065cd562c446fd6aa5d58",
+        "FR-CALC-SUB-001": "37ea680d3ef543e17e9d17a6934f143fd246481e8695797d9bb9f1c3f9b92b9b"
+      }
+    },
+    "code:domain.format_result": {
+      "kind": "code",
+      "path": "src/calculator/domain.py",
+      "sha256": "94697e11a6894f83c2dd87131dcfbdf1baf5dcb2f30086a00c7be61811009a8b",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/domain.py"
+        },
+        {
+          "type": "implements",
+          "target": "BR-003"
+        },
+        {
+          "type": "implements",
+          "target": "DR-002"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/domain.py": "4446f6db76b4213dbc90796411b3eff8393ba2848022ea7574bf1d992a8397ef",
+        "BR-003": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea",
+        "DR-002": "e0975531c0479031d28db481806da422fbfc9e0ff5750a44ed36c19a60a07578"
+      }
+    },
+    "code:domain.parse_operand": {
+      "kind": "code",
+      "path": "src/calculator/domain.py",
+      "sha256": "ab92bf86192bdff5eae5d5e9d5cf01ae13d3b973257f70f739fcd3864969fb4a",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/domain.py"
+        },
+        {
+          "type": "implements",
+          "target": "BR-002"
+        },
+        {
+          "type": "implements",
+          "target": "DR-001"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-002"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/domain.py": "4446f6db76b4213dbc90796411b3eff8393ba2848022ea7574bf1d992a8397ef",
+        "BR-002": "54b3e737f1e9fc6a7361d330c5ef9f88aed3340825071b8651711d5555f0eaf6",
+        "DR-001": "7d57f9f8fac7347d1dd06755b7cbe936b5a485255a53439e6a303203dd5c2f43",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16"
+      }
+    },
+    "code:domain.subtract": {
+      "kind": "code",
+      "path": "src/calculator/domain.py",
+      "sha256": "b8e81b8944186206655b594c28b62c3e670a20187ab5af672ef290e830fd551c",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/domain.py"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-002"
+        },
+        {
+          "type": "implements",
+          "target": "BR-001"
+        },
+        {
+          "type": "implements",
+          "target": "BR-004"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-SUB-001"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/domain.py": "4446f6db76b4213dbc90796411b3eff8393ba2848022ea7574bf1d992a8397ef",
+        "ADR-002": "63638089ba634236f4a91d0af081e5f3748a080c9d3a292fecf6efc8d8a6f8bb",
+        "BR-001": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06",
+        "BR-004": "434a346367c527fbf705516ca83bde5430ee762c2ff3035fe4fb97d93b30ee50",
+        "FR-CALC-SUB-001": "37ea680d3ef543e17e9d17a6934f143fd246481e8695797d9bb9f1c3f9b92b9b"
+      }
+    },
+    "code:main.compute": {
+      "kind": "code",
+      "path": "src/calculator/main.py",
+      "sha256": "c31ff5b3fb9b0fc7e8eec170b87314bea2adfed1d5e1104a6a4cf1753b45356d",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/main.py"
+        },
+        {
+          "type": "implements",
+          "target": "AR-CALC-001"
+        },
+        {
+          "type": "implements",
+          "target": "BR-005"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-002"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-ADD-001"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-SUB-001"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-003"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/main.py": "595d8ad5a61220650beef86c67cb3eab479a160a2363bb0d5289faa90742ac59",
+        "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
+        "BR-005": "89b325844e797a8cfc93a99d96ba9af0bea9e123007ac6cea18c6a0ba6980cad",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
+        "FR-CALC-ADD-001": "863a19b079823919463b37403f841ee6129516e0e37065cd562c446fd6aa5d58",
+        "FR-CALC-SUB-001": "37ea680d3ef543e17e9d17a6934f143fd246481e8695797d9bb9f1c3f9b92b9b",
+        "NFR-003": "be897d5b7ce845c1b200863718102b5a3499854c80ebbee758eb12755c6c32c4"
+      }
+    },
+    "code:main.create_app": {
+      "kind": "code",
+      "path": "src/calculator/main.py",
+      "sha256": "5a8024d79464035d0dba2e72dd7aa0e2d7dea0056904b0f78ff21bf7a41f1c4d",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/main.py"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-001"
+        },
+        {
+          "type": "implements",
+          "target": "AR-001"
+        },
+        {
+          "type": "implements",
+          "target": "AR-CALC-001"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-004"
+        },
+        {
+          "type": "implements",
+          "target": "SR-001"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/main.py": "595d8ad5a61220650beef86c67cb3eab479a160a2363bb0d5289faa90742ac59",
+        "ADR-001": "6cdcdcc8ed0cbc7210881111698339039124e965d62584b1578f5e840bf315d2",
+        "AR-001": "b5358ad8875f3eb22417b6b656eae6ed84bc2bf170f04594835facb4300d9411",
+        "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
+        "NFR-004": "c196bc9fa658e2caed2ebc209402617bcd48008d720546cbadd9cbb53ee68bab",
+        "SR-001": "68e861649e38be35414be15083cff9d39ca6a76e9c2176f61610887ad3f4c2d8"
+      }
+    },
+    "code:main.health": {
+      "kind": "code",
+      "path": "src/calculator/main.py",
+      "sha256": "2c59220d80c0415748a0decab2c364b6245be9e7c890a720c596ab38192a448d",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/main.py"
+        },
+        {
+          "type": "implements",
+          "target": "AR-001"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-005"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/main.py": "595d8ad5a61220650beef86c67cb3eab479a160a2363bb0d5289faa90742ac59",
+        "AR-001": "b5358ad8875f3eb22417b6b656eae6ed84bc2bf170f04594835facb4300d9411",
+        "NFR-005": "d6645aae85f5468215faed3c5173c57e0c1d45a4da952823f276c43574fc2a16"
+      }
+    },
+    "code:main.index": {
+      "kind": "code",
+      "path": "src/calculator/main.py",
+      "sha256": "98182c58738d43e1f1787014ec73c479697cbd6642bbd3c6a39c2281107f7790",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/main.py"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-001"
+        },
+        {
+          "type": "implements",
+          "target": "UI-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/main.py": "595d8ad5a61220650beef86c67cb3eab479a160a2363bb0d5289faa90742ac59",
+        "ADR-001": "6cdcdcc8ed0cbc7210881111698339039124e965d62584b1578f5e840bf315d2",
+        "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
+      }
+    },
+    "code:main.validation_error": {
+      "kind": "code",
+      "path": "src/calculator/main.py",
+      "sha256": "8d74de4cf9dd97509589cc3496d61ae6ab5e662da4d7eff674a4a0543d5d7b65",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/main.py"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-005"
+        },
+        {
+          "type": "implements",
+          "target": "DR-CALC-002"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-002"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-004"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-002"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-003"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/main.py": "595d8ad5a61220650beef86c67cb3eab479a160a2363bb0d5289faa90742ac59",
+        "ADR-005": "3930815acfa394f9f609c23ab1aafdf8c08345ecb5eb8303a7887a6de962232a",
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29",
+        "NFR-003": "be897d5b7ce845c1b200863718102b5a3499854c80ebbee758eb12755c6c32c4"
+      }
+    },
+    "code:tests.api.client": {
+      "kind": "code",
+      "path": "tests/api/test_api.py",
+      "sha256": "26792174c34be2ada01a83f2167f29d0b36ebfb0c1a49b48c125a3b9645744d5",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:tests/api/test_api.py"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-001"
+        },
+        {
+          "type": "implements",
+          "target": "AR-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "ADR-001": "6cdcdcc8ed0cbc7210881111698339039124e965d62584b1578f5e840bf315d2",
+        "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7"
+      }
+    },
+    "code:tests.spec_data.scenario_examples": {
+      "kind": "code",
+      "path": "tests/spec_data.py",
+      "sha256": "4758bf88f382c776d38c6aec058b44b33f3d2732ffccb31fc285d71b1118ad99",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:tests/spec_data.py"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-004"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-006"
+        }
+      ],
+      "source_hashes": {
+        "file:tests/spec_data.py": "24d27b1773b0acb462d582b5587b6da73a349174d17352e8cbe61777242e42d2",
+        "ADR-004": "4d0d9637e9b0f2f25587c58390c19d772cafe52cebe92d9291d55987cd94f54a",
+        "NFR-006": "f126e453186f3590c90406f3b57b9b32eec9ea46ecf20bde402817e2bbd858bb"
+      }
+    },
+    "code:tests.ui.browser": {
+      "kind": "code",
+      "path": "tests/ui/conftest.py",
+      "sha256": "be516f3e53fe0910463797c0b674c490433db5a137a320189be17ea4bd9516e6",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:tests/ui/conftest.py"
+        },
+        {
+          "type": "implements",
+          "target": "CON-003"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-001"
+        },
+        {
+          "type": "implements",
+          "target": "SR-001"
+        }
+      ],
+      "source_hashes": {
+        "file:tests/ui/conftest.py": "169755858d8138c2d76b49dd4fff9e247dcd9162f1aeeed055a65822c092c2d3",
+        "CON-003": "6e7b9bfdf321b91367bd739bc25475d07dd28b4ed264f7ce033f791cb376464e",
+        "NFR-001": "d5c2d625ca2d3842bb3a196117571f936a888625be822e558f4f7059d637e50e",
+        "SR-001": "68e861649e38be35414be15083cff9d39ca6a76e9c2176f61610887ad3f4c2d8"
+      }
+    },
+    "code:tests.ui.fill": {
+      "kind": "code",
+      "path": "tests/ui/test_calculator.py",
+      "sha256": "5c9dd4bf13c49210cb96f7f18e1f36a9caadb2b917c79eb2358059c988c56bf7",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:tests/ui/test_calculator.py"
+        },
+        {
+          "type": "implements",
+          "target": "UI-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "file:tests/ui/test_calculator.py": "96a56dd7e69b63e9fba8934d7ad840920dc393716dc4017ff6508c6023f1550d",
+        "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
+      }
+    },
+    "code:tests.ui.live_url": {
+      "kind": "code",
+      "path": "tests/ui/conftest.py",
+      "sha256": "f936ce5c99926960f8896e256183d1436964617059d036090aebdf73e7d8da16",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:tests/ui/conftest.py"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-001"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-004"
+        }
+      ],
+      "source_hashes": {
+        "file:tests/ui/conftest.py": "169755858d8138c2d76b49dd4fff9e247dcd9162f1aeeed055a65822c092c2d3",
+        "ADR-001": "6cdcdcc8ed0cbc7210881111698339039124e965d62584b1578f5e840bf315d2",
+        "NFR-004": "c196bc9fa658e2caed2ebc209402617bcd48008d720546cbadd9cbb53ee68bab"
+      }
+    },
+    "code:tests.ui.page": {
+      "kind": "code",
+      "path": "tests/ui/conftest.py",
+      "sha256": "eddbfd931d873208c55949a73df7df113bd1bfea517ed73bd9baf9759383c55f",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:tests/ui/conftest.py"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-001"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-003"
+        },
+        {
+          "type": "implements",
+          "target": "UI-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "file:tests/ui/conftest.py": "169755858d8138c2d76b49dd4fff9e247dcd9162f1aeeed055a65822c092c2d3",
+        "NFR-001": "d5c2d625ca2d3842bb3a196117571f936a888625be822e558f4f7059d637e50e",
+        "NFR-003": "be897d5b7ce845c1b200863718102b5a3499854c80ebbee758eb12755c6c32c4",
+        "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
+      }
+    },
+    "code:trace.collect": {
+      "kind": "code",
+      "path": "scripts/trace_check.py",
+      "sha256": "7f94571b7888cca2545aaaefa54c39208ffff4a54ad79bbe64a54c38e42726c1",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:scripts/trace_check.py"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-004"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-006"
+        }
+      ],
+      "source_hashes": {
+        "file:scripts/trace_check.py": "6c7bf592d800e1a32428e704403b3984a526f2cdd0b126311ef5d0bda6c2c747",
+        "ADR-004": "4d0d9637e9b0f2f25587c58390c19d772cafe52cebe92d9291d55987cd94f54a",
+        "NFR-006": "f126e453186f3590c90406f3b57b9b32eec9ea46ecf20bde402817e2bbd858bb"
+      }
+    },
+    "code:trace.compare": {
+      "kind": "code",
+      "path": "scripts/trace_check.py",
+      "sha256": "3f6a752605a691136e8fb8005af48ac8062b1a6b96b6e72bc6c2f492bcc84569",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:scripts/trace_check.py"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-004"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-006"
+        }
+      ],
+      "source_hashes": {
+        "file:scripts/trace_check.py": "6c7bf592d800e1a32428e704403b3984a526f2cdd0b126311ef5d0bda6c2c747",
+        "ADR-004": "4d0d9637e9b0f2f25587c58390c19d772cafe52cebe92d9291d55987cd94f54a",
+        "NFR-006": "f126e453186f3590c90406f3b57b9b32eec9ea46ecf20bde402817e2bbd858bb"
+      }
+    },
+    "code:trace.digest": {
+      "kind": "code",
+      "path": "scripts/trace_check.py",
+      "sha256": "4a3c2e11eee7680e74ddabfb4840e3b0264d71dfbda7f233cfefaa54c4d8aca9",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:scripts/trace_check.py"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-004"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-006"
+        }
+      ],
+      "source_hashes": {
+        "file:scripts/trace_check.py": "6c7bf592d800e1a32428e704403b3984a526f2cdd0b126311ef5d0bda6c2c747",
+        "ADR-004": "4d0d9637e9b0f2f25587c58390c19d772cafe52cebe92d9291d55987cd94f54a",
+        "NFR-006": "f126e453186f3590c90406f3b57b9b32eec9ea46ecf20bde402817e2bbd858bb"
+      }
+    },
+    "code:trace.main": {
+      "kind": "code",
+      "path": "scripts/trace_check.py",
+      "sha256": "a4cfb0d5a9ba25e77020caab667191b3a8b116082cd984818fb58cba0ff7404a",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:scripts/trace_check.py"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-004"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-006"
+        }
+      ],
+      "source_hashes": {
+        "file:scripts/trace_check.py": "6c7bf592d800e1a32428e704403b3984a526f2cdd0b126311ef5d0bda6c2c747",
+        "ADR-004": "4d0d9637e9b0f2f25587c58390c19d772cafe52cebe92d9291d55987cd94f54a",
+        "NFR-006": "f126e453186f3590c90406f3b57b9b32eec9ea46ecf20bde402817e2bbd858bb"
+      }
+    },
+    "code:trace.paths": {
+      "kind": "code",
+      "path": "scripts/trace_check.py",
+      "sha256": "1a27d24e8c34c2742fcac28b0bda2c64f2145639b2872cbe6fbbb925c426c52d",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:scripts/trace_check.py"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-004"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-006"
+        }
+      ],
+      "source_hashes": {
+        "file:scripts/trace_check.py": "6c7bf592d800e1a32428e704403b3984a526f2cdd0b126311ef5d0bda6c2c747",
+        "ADR-004": "4d0d9637e9b0f2f25587c58390c19d772cafe52cebe92d9291d55987cd94f54a",
+        "NFR-006": "f126e453186f3590c90406f3b57b9b32eec9ea46ecf20bde402817e2bbd858bb"
+      }
+    },
+    "code:trace.valid_identifier": {
+      "kind": "code",
+      "path": "scripts/trace_check.py",
+      "sha256": "7aba0faf4ecdc7ba5eb38840e7bd4f54863d333ef10c34af639f472b6182fad5",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:scripts/trace_check.py"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-004"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-006"
+        }
+      ],
+      "source_hashes": {
+        "file:scripts/trace_check.py": "6c7bf592d800e1a32428e704403b3984a526f2cdd0b126311ef5d0bda6c2c747",
+        "ADR-004": "4d0d9637e9b0f2f25587c58390c19d772cafe52cebe92d9291d55987cd94f54a",
+        "NFR-006": "f126e453186f3590c90406f3b57b9b32eec9ea46ecf20bde402817e2bbd858bb"
+      }
+    },
+    "code:ui.App": {
+      "kind": "code",
+      "path": "frontend/src/App.jsx",
+      "sha256": "2556f1b857083aaed6d7bbabd8b8b410e08514c837b2547312aea41aaf96709c",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:frontend/src/App.jsx"
+        },
+        {
+          "type": "implements",
+          "target": "CON-002"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-001"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-003"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-005"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-001"
+        },
+        {
+          "type": "implements",
+          "target": "UI-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "file:frontend/src/App.jsx": "529c286f8053e7dc5dfbc5e05db5562ccb7e11a7c287de13177771a1983350cf",
+        "CON-002": "8bab127f7d30742a8422b47039a74dda056179e16b3d4efadbf251a2dca76ef0",
+        "FR-CALC-001": "2de8a6921a8add129ad3aa16c18f8a7b99ce697de5842f558e50aa155f416f23",
+        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-005": "142c5a84ff02c64a8eee372bdc2354450a51a4338854a7aa5f09c0dff2d09896",
+        "NFR-001": "d5c2d625ca2d3842bb3a196117571f936a888625be822e558f4f7059d637e50e",
+        "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
+      }
+    },
+    "code:ui.App.change": {
+      "kind": "code",
+      "path": "frontend/src/App.jsx",
+      "sha256": "12854c86fbef3bcefe2906dd05c05b86c8901ac4614a929090fc5c5cd71b57f8",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:frontend/src/App.jsx"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-003"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-005"
+        }
+      ],
+      "source_hashes": {
+        "file:frontend/src/App.jsx": "529c286f8053e7dc5dfbc5e05db5562ccb7e11a7c287de13177771a1983350cf",
+        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-005": "142c5a84ff02c64a8eee372bdc2354450a51a4338854a7aa5f09c0dff2d09896"
+      }
+    },
+    "code:ui.App.submit": {
+      "kind": "code",
+      "path": "frontend/src/App.jsx",
+      "sha256": "eadbf213e9cf0b89d417b7b8497d78c0dd23ea9c8b57b4a08616643abc03a7ab",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:frontend/src/App.jsx"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-003"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-004"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-005"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-002"
+        }
+      ],
+      "source_hashes": {
+        "file:frontend/src/App.jsx": "529c286f8053e7dc5dfbc5e05db5562ccb7e11a7c287de13177771a1983350cf",
+        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
+        "FR-CALC-005": "142c5a84ff02c64a8eee372bdc2354450a51a4338854a7aa5f09c0dff2d09896",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29"
+      }
+    },
+    "code:ui.calculateRequest": {
+      "kind": "code",
+      "path": "frontend/src/App.jsx",
+      "sha256": "a33cbcfe4e25ca1bf42598a5f1d871da2855123eab289eaeedabe86dd0021a25",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:frontend/src/App.jsx"
+        },
+        {
+          "type": "implements",
+          "target": "AR-CALC-001"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-001"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-004"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-002"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-003"
+        }
+      ],
+      "source_hashes": {
+        "file:frontend/src/App.jsx": "529c286f8053e7dc5dfbc5e05db5562ccb7e11a7c287de13177771a1983350cf",
+        "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
+        "FR-CALC-001": "2de8a6921a8add129ad3aa16c18f8a7b99ce697de5842f558e50aa155f416f23",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29",
+        "NFR-003": "be897d5b7ce845c1b200863718102b5a3499854c80ebbee758eb12755c6c32c4"
+      }
+    },
+    "code:ui.layout": {
+      "kind": "code",
+      "path": "frontend/src/styles.css",
+      "sha256": "f863c2c26f52a307f2ff1653165ebfc9d105f5f371667c9b63cf593dd6ece6a0",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:frontend/src/styles.css"
+        },
+        {
+          "type": "implements",
+          "target": "NFR-001"
+        },
+        {
+          "type": "implements",
+          "target": "UI-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "file:frontend/src/styles.css": "f863c2c26f52a307f2ff1653165ebfc9d105f5f371667c9b63cf593dd6ece6a0",
+        "NFR-001": "d5c2d625ca2d3842bb3a196117571f936a888625be822e558f4f7059d637e50e",
+        "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
+      }
+    },
+    "code:ui.normalizeOperand": {
+      "kind": "code",
+      "path": "frontend/src/App.jsx",
+      "sha256": "fa27f5a53a9a344208a444d56daf638d845b9f08e499969c31f8a92bde687021",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:frontend/src/App.jsx"
+        },
+        {
+          "type": "implements",
+          "target": "DR-001"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "file:frontend/src/App.jsx": "529c286f8053e7dc5dfbc5e05db5562ccb7e11a7c287de13177771a1983350cf",
+        "DR-001": "7d57f9f8fac7347d1dd06755b7cbe936b5a485255a53439e6a303203dd5c2f43",
+        "FR-CALC-001": "2de8a6921a8add129ad3aa16c18f8a7b99ce697de5842f558e50aa155f416f23"
+      }
+    },
+    "code:ui.viteConfig": {
+      "kind": "code",
+      "path": "frontend/vite.config.js",
+      "sha256": "e0eca420361384614c998e01090211c49d6cfec8748ce0ff32c087396ee8cc6a",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:frontend/vite.config.js"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-001"
+        },
+        {
+          "type": "implements",
+          "target": "AR-CALC-001"
+        },
+        {
+          "type": "implements",
+          "target": "SR-001"
+        }
+      ],
+      "source_hashes": {
+        "file:frontend/vite.config.js": "e0eca420361384614c998e01090211c49d6cfec8748ce0ff32c087396ee8cc6a",
+        "ADR-001": "6cdcdcc8ed0cbc7210881111698339039124e965d62584b1578f5e840bf315d2",
+        "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
+        "SR-001": "68e861649e38be35414be15083cff9d39ca6a76e9c2176f61610887ad3f4c2d8"
+      }
+    },
+    "file:.dockerignore": {
+      "kind": "file",
+      "path": ".dockerignore",
+      "sha256": "4737c561596a6a930c5e53617b870a273a49faf58a7cec010bf0316b65565a6b",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:.github/workflows/ci.yml": {
+      "kind": "file",
+      "path": ".github/workflows/ci.yml",
+      "sha256": "0378239665b2ccef831878e6863a9ec3c8fdb1aa0dd4f7706872460b6cbd5fdb",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:.gitignore": {
+      "kind": "file",
+      "path": ".gitignore",
+      "sha256": "dfbb2459fb67014c7580e87bbe51d49882a47450908208bb4b40478af1d3cfdc",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:.python-version": {
+      "kind": "file",
+      "path": ".python-version",
+      "sha256": "0274de69a1a261a3955210d5bd85e68ea0f1064f985dfd051521b9daf75ee8c0",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:AGENTS.md": {
+      "kind": "file",
+      "path": "AGENTS.md",
+      "sha256": "0ea5a63c4d882b30df6613f2d416bf86c8989899d9f9623f4671e3b0025e1532",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:Dockerfile": {
+      "kind": "file",
+      "path": "Dockerfile",
+      "sha256": "e9d89543660ec8438120192f2ddcf69a13d4528f7a4698a4f5635df2e080b1f1",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:README.md": {
+      "kind": "file",
+      "path": "README.md",
+      "sha256": "2ef64b5f3fb7dbe5007d098d1977cc5ff6e2269a9c00256289c0cc325250e39b",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/architecture/architecture.md": {
+      "kind": "file",
+      "path": "docs/architecture/architecture.md",
+      "sha256": "0ad32c0acf6942a6509327135d83fdcad5918acc67ccffbafcfd36a2f82f46bf",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/architecture/decisions.md": {
+      "kind": "file",
+      "path": "docs/architecture/decisions.md",
+      "sha256": "c625f39f5679c014a4f8512557db2eb66afd5bbb6743854dfab567aad2c5559c",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/customer/acceptance.md": {
+      "kind": "file",
+      "path": "docs/customer/acceptance.md",
+      "sha256": "a31c91b5e9a6c199371cc9855519e5f51c9f99acf8511330f183d373151f6f2a",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/index.md": {
+      "kind": "file",
+      "path": "docs/index.md",
+      "sha256": "1a39922d0b8280d7e00c10d12ab765ca0f10d420548a3d1b92539371cad8878e",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/operations/deployment.md": {
+      "kind": "file",
+      "path": "docs/operations/deployment.md",
+      "sha256": "b939d51c26864d95e1ecc54f78ca5afed439892c5685bbaca5825db33c7e278c",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/quality/acceptance-index.md": {
+      "kind": "file",
+      "path": "docs/quality/acceptance-index.md",
+      "sha256": "76926c7cf42f4cc48cadba33b17c8af1103113e4277af95d07c032a33da7802b",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/requirements/business-context/applicability.md": {
+      "kind": "file",
+      "path": "docs/requirements/business-context/applicability.md",
+      "sha256": "fb48132b5208aa13dcf4420bd2ba5d1674e8d0185cd28a74552d7a61e21d4a72",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/requirements/business-context/business-requirements.md": {
+      "kind": "file",
+      "path": "docs/requirements/business-context/business-requirements.md",
+      "sha256": "4f3cb38401ad8d996babd0ba1940d713c663e5ad72a481cfbeca3f0c7f915339",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/requirements/business-context/feature-catalog.md": {
+      "kind": "file",
+      "path": "docs/requirements/business-context/feature-catalog.md",
+      "sha256": "c890240c3f491efbb8e5ac60b4a87caf0daff3cb2401e69a8e0b26be32faf0cb",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/requirements/business-context/glossary.md": {
+      "kind": "file",
+      "path": "docs/requirements/business-context/glossary.md",
+      "sha256": "6df288cf8d81a85ef7e9f4d47d7e2553c5083a4f05420315c58c75241d50cfe1",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/requirements/business-context/product-brief.md": {
+      "kind": "file",
+      "path": "docs/requirements/business-context/product-brief.md",
+      "sha256": "41fe65738c19b4bb3eebc809177c33b978255d21e06183ee1a52579b282db4d2",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/requirements/features/calc/acceptance.feature": {
+      "kind": "file",
+      "path": "docs/requirements/features/calc/acceptance.feature",
+      "sha256": "a978ab01eeb6d1f7de2f588966430c058d9bb1f1e906add5448124898ca8d436",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/requirements/features/calc/add.feature": {
+      "kind": "file",
+      "path": "docs/requirements/features/calc/add.feature",
+      "sha256": "60e119ae81222c936ddafd0e0b67cd8e47fcab4e38762b770e9990da5c630613",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/requirements/features/calc/api-requirements.md": {
+      "kind": "file",
+      "path": "docs/requirements/features/calc/api-requirements.md",
+      "sha256": "bcc2dc67dd5f9157c5ad7005b5ff3a4c9979170111fffa3dbe665c600d0543cb",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/requirements/features/calc/data-requirements.md": {
+      "kind": "file",
+      "path": "docs/requirements/features/calc/data-requirements.md",
+      "sha256": "2d6e6f51d0ba8d6c2788ea1986ac11a6bf07bf8892d9113b863569885a415081",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/requirements/features/calc/subtract.feature": {
+      "kind": "file",
+      "path": "docs/requirements/features/calc/subtract.feature",
+      "sha256": "d053d715b894660a2fa4c16756c7ef92810056996925240dc74477c36245f52c",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/requirements/features/calc/system-requirements.md": {
+      "kind": "file",
+      "path": "docs/requirements/features/calc/system-requirements.md",
+      "sha256": "b982c06957f067638ff3a367816154215ead1de1b2b12eeb3198c5c75d8d124c",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/requirements/features/calc/ui-requirements.md": {
+      "kind": "file",
+      "path": "docs/requirements/features/calc/ui-requirements.md",
+      "sha256": "eb67d3186569009accec9e8ff69c0be1e88417b4fbbc03036ead32f524bd6a87",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/requirements/global/api-requirements.md": {
+      "kind": "file",
+      "path": "docs/requirements/global/api-requirements.md",
+      "sha256": "e053056da2d529c74903a2a53164bf38177f17578d2127e6ce119f437e5679b7",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/requirements/global/data-requirements.md": {
+      "kind": "file",
+      "path": "docs/requirements/global/data-requirements.md",
+      "sha256": "b4dd018e7acb39df9cd683289a7f14a1e497749d872052e23d9c750675acfc8d",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/requirements/global/non-functional-and-system.md": {
+      "kind": "file",
+      "path": "docs/requirements/global/non-functional-and-system.md",
+      "sha256": "d76f3640c19462ad9a40554bdecedcabc06f1647fe18af552bbf514ec631ed34",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/standards/standards.md": {
+      "kind": "file",
+      "path": "docs/standards/standards.md",
+      "sha256": "78cbbd267794034dcb801aa963d859b1233fec724d56c75d90ed90c4a2f6e250",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/standards/templates/acceptance.md": {
+      "kind": "file",
+      "path": "docs/standards/templates/acceptance.md",
+      "sha256": "cd971963a7549e67e9d91b0477b0176a0582d6c39e3b5ea77a0c16a4200dd9b3",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/standards/templates/architecture.md": {
+      "kind": "file",
+      "path": "docs/standards/templates/architecture.md",
+      "sha256": "2949468904c87b42d3f960a2f88469b44b43111fea5bb19e0397267b833c6502",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/standards/templates/code-and-test.md": {
+      "kind": "file",
+      "path": "docs/standards/templates/code-and-test.md",
+      "sha256": "b630dc10f7cbe276529094c6f817a54187c34e362a7078235fb071a8e7773e70",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/standards/templates/product-brief.md": {
+      "kind": "file",
+      "path": "docs/standards/templates/product-brief.md",
+      "sha256": "b8542a26b9db32d7d47af2e9ac039b15a763efaf11df997bed54711fe3f7df43",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/standards/templates/publication-and-operations.md": {
+      "kind": "file",
+      "path": "docs/standards/templates/publication-and-operations.md",
+      "sha256": "eedad0b8a1884396178551b715a2004950ab1b19245cca6cb22d1317c16167a0",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/standards/templates/requirement.md": {
+      "kind": "file",
+      "path": "docs/standards/templates/requirement.md",
+      "sha256": "6640d37076c8002f0b32f4332582e4d8695399d776c763f9cabf643bff5e0fd3",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/standards/traceability.md": {
+      "kind": "file",
+      "path": "docs/standards/traceability.md",
+      "sha256": "2b1665b5957896abc9b1ce37173b3788c29def4aa88afb3c27f319642fd6342e",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:docs/user/user-guide.md": {
+      "kind": "file",
+      "path": "docs/user/user-guide.md",
+      "sha256": "867f8e0f63c5936d1442995c2a76868d7d8e611af635ab4045a106729b1caee3",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:frontend/index.html": {
+      "kind": "file",
+      "path": "frontend/index.html",
+      "sha256": "f0e0f088cefaed7fc8582b2683642a2562ddfe3fa2900f12ec3962cadda826ab",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:frontend/package-lock.json": {
+      "kind": "file",
+      "path": "frontend/package-lock.json",
+      "sha256": "54df9da13f6ffd3e6de29f392e23047322d8a11aeb9a25818dfa90085a2f770b",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:frontend/package.json": {
+      "kind": "file",
+      "path": "frontend/package.json",
+      "sha256": "75dc4b93cb98f6467445ee1bd5e6aa3a3786fb7de479db1d136ff9e54c1a07ca",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:frontend/src/App.jsx": {
+      "kind": "file",
+      "path": "frontend/src/App.jsx",
+      "sha256": "529c286f8053e7dc5dfbc5e05db5562ccb7e11a7c287de13177771a1983350cf",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:frontend/src/main.jsx": {
+      "kind": "file",
+      "path": "frontend/src/main.jsx",
+      "sha256": "5ab2612f85ca03c525684bc024748ec2210528d14731629a8ec086081a03e3c0",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:frontend/src/styles.css": {
+      "kind": "file",
+      "path": "frontend/src/styles.css",
+      "sha256": "f863c2c26f52a307f2ff1653165ebfc9d105f5f371667c9b63cf593dd6ece6a0",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:frontend/vite.config.js": {
+      "kind": "file",
+      "path": "frontend/vite.config.js",
+      "sha256": "e0eca420361384614c998e01090211c49d6cfec8748ce0ff32c087396ee8cc6a",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:pyproject.toml": {
+      "kind": "file",
+      "path": "pyproject.toml",
+      "sha256": "f2cbbc5f8f091ef25e49507a9be1c59ced5627a6dbc65d596db6960cecc01815",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:scripts/trace_check.py": {
+      "kind": "file",
+      "path": "scripts/trace_check.py",
+      "sha256": "6c7bf592d800e1a32428e704403b3984a526f2cdd0b126311ef5d0bda6c2c747",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:src/calculator/__init__.py": {
+      "kind": "file",
+      "path": "src/calculator/__init__.py",
+      "sha256": "e165b6b5795cf73dc3b9ad122d26cc197af0b02f144ebd7aecca756bc016f56f",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:src/calculator/contracts.py": {
+      "kind": "file",
+      "path": "src/calculator/contracts.py",
+      "sha256": "9d5982e130f5b2cc8cc7c2a668a11ee39db2220e8eb0a87af0b2ed2ae70082d2",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:src/calculator/domain.py": {
+      "kind": "file",
+      "path": "src/calculator/domain.py",
+      "sha256": "4446f6db76b4213dbc90796411b3eff8393ba2848022ea7574bf1d992a8397ef",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:src/calculator/main.py": {
+      "kind": "file",
+      "path": "src/calculator/main.py",
+      "sha256": "595d8ad5a61220650beef86c67cb3eab479a160a2363bb0d5289faa90742ac59",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:tests/__init__.py": {
+      "kind": "file",
+      "path": "tests/__init__.py",
+      "sha256": "b7dc87625e10ca323475924d5258a617adfe6b8561662e45e848c33a8d8acd0d",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:tests/api/test_api.py": {
+      "kind": "file",
+      "path": "tests/api/test_api.py",
+      "sha256": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:tests/quality/test_trace_check.py": {
+      "kind": "file",
+      "path": "tests/quality/test_trace_check.py",
+      "sha256": "b58e3d2c07408e87e48c3403424f44130fed3c874638870858bfb6514f3dd722",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:tests/spec_data.py": {
+      "kind": "file",
+      "path": "tests/spec_data.py",
+      "sha256": "24d27b1773b0acb462d582b5587b6da73a349174d17352e8cbe61777242e42d2",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:tests/ui/conftest.py": {
+      "kind": "file",
+      "path": "tests/ui/conftest.py",
+      "sha256": "169755858d8138c2d76b49dd4fff9e247dcd9162f1aeeed055a65822c092c2d3",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:tests/ui/test_calculator.py": {
+      "kind": "file",
+      "path": "tests/ui/test_calculator.py",
+      "sha256": "96a56dd7e69b63e9fba8934d7ad840920dc393716dc4017ff6508c6023f1550d",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:tests/unit/test_domain.py": {
+      "kind": "file",
+      "path": "tests/unit/test_domain.py",
+      "sha256": "8eef03fc8f38f405a5d794210926c4beee8cb4f32e7f737647ea6e05e18d7013",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:uv.lock": {
+      "kind": "file",
+      "path": "uv.lock",
+      "sha256": "dfefd3a11512ee97089564f705d04e1a37d41ae7ff68a1d5d404d91e53518d62",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "file:zensical.toml": {
+      "kind": "file",
+      "path": "zensical.toml",
+      "sha256": "c51ff3352fd6290f33745cfb06b8aea6cdf02df4da098e98344632903c320d43",
+      "relations": [],
+      "source_hashes": {}
+    },
+    "test:api.test_add": {
+      "kind": "test",
+      "path": "tests/api/test_api.py",
+      "sha256": "cf46da8647dbe708d2127b2a73307319e9b280ea706299c357bd68bd923b019d",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-ADD-001"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/api/test_api.py"
+        },
+        {
+          "type": "verifies",
+          "target": "AR-CALC-001"
+        },
+        {
+          "type": "verifies",
+          "target": "DR-CALC-002"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-ADD-001"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-ADD-001": "9e0cdcd05e45553bffeec69a8517062e2903eaf6076f32fbc811801660adc0fb",
+        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+        "FR-CALC-ADD-001": "863a19b079823919463b37403f841ee6129516e0e37065cd562c446fd6aa5d58"
+      }
+    },
+    "test:api.test_bad_operand": {
+      "kind": "test",
+      "path": "tests/api/test_api.py",
+      "sha256": "551b8d0f3f6cff6910367c5bd5ffa6d4c381b68939343dee2f3f2d98331cac6d",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-001"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/api/test_api.py"
+        },
+        {
+          "type": "verifies",
+          "target": "DR-CALC-002"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-002"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-004"
+        },
+        {
+          "type": "verifies",
+          "target": "NFR-002"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-001": "c8a6a6c319ad5bcf5edacee28db48a62d86a3e14d46a1118b0b04acc8b756f29",
+        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29"
+      }
+    },
+    "test:api.test_bad_request": {
+      "kind": "test",
+      "path": "tests/api/test_api.py",
+      "sha256": "c13f2e7dbae2a9c7f794c67da7a065d874d4fcf72829eb62e7ac72f07d8ce8b1",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-002"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/api/test_api.py"
+        },
+        {
+          "type": "verifies",
+          "target": "CON-001"
+        },
+        {
+          "type": "verifies",
+          "target": "DR-CALC-001"
+        },
+        {
+          "type": "verifies",
+          "target": "DR-CALC-002"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-002"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-004"
+        },
+        {
+          "type": "verifies",
+          "target": "NFR-002"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-002": "8ef0c6cb35d68b699e4152b11679594888692ff97332413afd35df2a8f73271b",
+        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "CON-001": "eedc25fe9165dbeb3dfa9091f21b0342fde3626ecd0651ab2af930f23b117832",
+        "DR-CALC-001": "1a8c1d8da8a723134cbecb580e130a057d89e77955c0b6a4f5d90e88444b3e10",
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29"
+      }
+    },
+    "test:api.test_health_and_independent_requests": {
+      "kind": "test",
+      "path": "tests/api/test_api.py",
+      "sha256": "776819417f013694c9536d0db42fed7846a27476de3d597864ebd2226b085272",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-007"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/api/test_api.py"
+        },
+        {
+          "type": "verifies",
+          "target": "AR-001"
+        },
+        {
+          "type": "verifies",
+          "target": "BR-005"
+        },
+        {
+          "type": "verifies",
+          "target": "CON-004"
+        },
+        {
+          "type": "verifies",
+          "target": "NFR-003"
+        },
+        {
+          "type": "verifies",
+          "target": "NFR-005"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-007": "1f0be1bab4af0a3aba0f5e58479dcf447de9b6bf4ce1ae4326ce21505ef94041",
+        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "AR-001": "b5358ad8875f3eb22417b6b656eae6ed84bc2bf170f04594835facb4300d9411",
+        "BR-005": "89b325844e797a8cfc93a99d96ba9af0bea9e123007ac6cea18c6a0ba6980cad",
+        "CON-004": "436234b8ce418f4ff737d4b126beb8ec56fdba15c5c9379ef3f72aaea1657515",
+        "NFR-003": "be897d5b7ce845c1b200863718102b5a3499854c80ebbee758eb12755c6c32c4",
+        "NFR-005": "d6645aae85f5468215faed3c5173c57e0c1d45a4da952823f276c43574fc2a16"
+      }
+    },
+    "test:api.test_no_input_leak": {
+      "kind": "test",
+      "path": "tests/api/test_api.py",
+      "sha256": "c6fecaeb4deb507bd02889a441c13be3bf84a50487041bb0b63e1e3abaf6625b",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-002"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/api/test_api.py"
+        },
+        {
+          "type": "verifies",
+          "target": "ADR-005"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-004"
+        },
+        {
+          "type": "verifies",
+          "target": "NFR-002"
+        },
+        {
+          "type": "verifies",
+          "target": "NFR-003"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-002": "8ef0c6cb35d68b699e4152b11679594888692ff97332413afd35df2a8f73271b",
+        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "ADR-005": "3930815acfa394f9f609c23ab1aafdf8c08345ecb5eb8303a7887a6de962232a",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29",
+        "NFR-003": "be897d5b7ce845c1b200863718102b5a3499854c80ebbee758eb12755c6c32c4"
+      }
+    },
+    "test:api.test_openapi": {
+      "kind": "test",
+      "path": "tests/api/test_api.py",
+      "sha256": "6b50bb60e71bd83751a887665abb1ac728aace328d21cee14030f4d66361a90e",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:tests/api/test_api.py"
+        },
+        {
+          "type": "verifies",
+          "target": "AR-001"
+        },
+        {
+          "type": "verifies",
+          "target": "AR-CALC-001"
+        },
+        {
+          "type": "verifies",
+          "target": "DR-CALC-001"
+        },
+        {
+          "type": "verifies",
+          "target": "DR-CALC-002"
+        }
+      ],
+      "source_hashes": {
+        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "AR-001": "b5358ad8875f3eb22417b6b656eae6ed84bc2bf170f04594835facb4300d9411",
+        "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
+        "DR-CALC-001": "1a8c1d8da8a723134cbecb580e130a057d89e77955c0b6a4f5d90e88444b3e10",
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058"
+      }
+    },
+    "test:api.test_subtract": {
+      "kind": "test",
+      "path": "tests/api/test_api.py",
+      "sha256": "1c1f622f94048ed5f0c087cdefea033ab689ce6d0f03b883287053a0f42d096e",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-SUB-001"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/api/test_api.py"
+        },
+        {
+          "type": "verifies",
+          "target": "AR-CALC-001"
+        },
+        {
+          "type": "verifies",
+          "target": "DR-CALC-002"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-SUB-001"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-SUB-001": "192bb64b537e2ddf8c3671f740ce6fea2dd0ef331b85bea487a479866e7b9a8e",
+        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+        "FR-CALC-SUB-001": "37ea680d3ef543e17e9d17a6934f143fd246481e8695797d9bb9f1c3f9b92b9b"
+      }
+    },
+    "test:domain.test_add": {
+      "kind": "test",
+      "path": "tests/unit/test_domain.py",
+      "sha256": "e249931a35d59b1795232d808071875f47705360fa7c00b1039c662c8d04e16f",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-ADD-001"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/unit/test_domain.py"
+        },
+        {
+          "type": "verifies",
+          "target": "ADR-002"
+        },
+        {
+          "type": "verifies",
+          "target": "BR-001"
+        },
+        {
+          "type": "verifies",
+          "target": "BR-003"
+        },
+        {
+          "type": "verifies",
+          "target": "DR-002"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-ADD-001"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-ADD-001": "9e0cdcd05e45553bffeec69a8517062e2903eaf6076f32fbc811801660adc0fb",
+        "file:tests/unit/test_domain.py": "8eef03fc8f38f405a5d794210926c4beee8cb4f32e7f737647ea6e05e18d7013",
+        "ADR-002": "63638089ba634236f4a91d0af081e5f3748a080c9d3a292fecf6efc8d8a6f8bb",
+        "BR-001": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06",
+        "BR-003": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea",
+        "DR-002": "e0975531c0479031d28db481806da422fbfc9e0ff5750a44ed36c19a60a07578",
+        "FR-CALC-ADD-001": "863a19b079823919463b37403f841ee6129516e0e37065cd562c446fd6aa5d58"
+      }
+    },
+    "test:domain.test_additional_invalid": {
+      "kind": "test",
+      "path": "tests/unit/test_domain.py",
+      "sha256": "7ff7e5f44bfa8ddf8bb72a30786f76f4987e0cddd4085cefc9f2a8543d29e145",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-001"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/unit/test_domain.py"
+        },
+        {
+          "type": "verifies",
+          "target": "DR-001"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-002"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-001": "c8a6a6c319ad5bcf5edacee28db48a62d86a3e14d46a1118b0b04acc8b756f29",
+        "file:tests/unit/test_domain.py": "8eef03fc8f38f405a5d794210926c4beee8cb4f32e7f737647ea6e05e18d7013",
+        "DR-001": "7d57f9f8fac7347d1dd06755b7cbe936b5a485255a53439e6a303203dd5c2f43",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16"
+      }
+    },
+    "test:domain.test_decimal_context": {
+      "kind": "test",
+      "path": "tests/unit/test_domain.py",
+      "sha256": "2a72b4af761ac1c394a1cc6a8f625397aea67b75f7f286d0ead1b88c89f5c5f2",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-ADD-001"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/unit/test_domain.py"
+        },
+        {
+          "type": "verifies",
+          "target": "ADR-002"
+        },
+        {
+          "type": "verifies",
+          "target": "BR-001"
+        },
+        {
+          "type": "verifies",
+          "target": "BR-003"
+        },
+        {
+          "type": "verifies",
+          "target": "DR-002"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-ADD-001": "9e0cdcd05e45553bffeec69a8517062e2903eaf6076f32fbc811801660adc0fb",
+        "file:tests/unit/test_domain.py": "8eef03fc8f38f405a5d794210926c4beee8cb4f32e7f737647ea6e05e18d7013",
+        "ADR-002": "63638089ba634236f4a91d0af081e5f3748a080c9d3a292fecf6efc8d8a6f8bb",
+        "BR-001": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06",
+        "BR-003": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea",
+        "DR-002": "e0975531c0479031d28db481806da422fbfc9e0ff5750a44ed36c19a60a07578"
+      }
+    },
+    "test:domain.test_format_result": {
+      "kind": "test",
+      "path": "tests/unit/test_domain.py",
+      "sha256": "fc6d29f0c605ef2adea727f5c31832d3bb8f3e4af8c808773536b6fd3ab4d31d",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-ADD-001"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/unit/test_domain.py"
+        },
+        {
+          "type": "verifies",
+          "target": "BR-003"
+        },
+        {
+          "type": "verifies",
+          "target": "DR-002"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-ADD-001": "9e0cdcd05e45553bffeec69a8517062e2903eaf6076f32fbc811801660adc0fb",
+        "file:tests/unit/test_domain.py": "8eef03fc8f38f405a5d794210926c4beee8cb4f32e7f737647ea6e05e18d7013",
+        "BR-003": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea",
+        "DR-002": "e0975531c0479031d28db481806da422fbfc9e0ff5750a44ed36c19a60a07578"
+      }
+    },
+    "test:domain.test_invalid_operand": {
+      "kind": "test",
+      "path": "tests/unit/test_domain.py",
+      "sha256": "4fb02b81a112674b0ce9c2c0c75f47020b3e723daf4a1a1d8179d06f1495afd8",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-001"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/unit/test_domain.py"
+        },
+        {
+          "type": "verifies",
+          "target": "BR-002"
+        },
+        {
+          "type": "verifies",
+          "target": "DR-001"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-002"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-001": "c8a6a6c319ad5bcf5edacee28db48a62d86a3e14d46a1118b0b04acc8b756f29",
+        "file:tests/unit/test_domain.py": "8eef03fc8f38f405a5d794210926c4beee8cb4f32e7f737647ea6e05e18d7013",
+        "BR-002": "54b3e737f1e9fc6a7361d330c5ef9f88aed3340825071b8651711d5555f0eaf6",
+        "DR-001": "7d57f9f8fac7347d1dd06755b7cbe936b5a485255a53439e6a303203dd5c2f43",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16"
+      }
+    },
+    "test:domain.test_subtract": {
+      "kind": "test",
+      "path": "tests/unit/test_domain.py",
+      "sha256": "d0a7672e050fd8911fc68e299be941f474c4a681b760febb8c737bb3203c7901",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-SUB-001"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/unit/test_domain.py"
+        },
+        {
+          "type": "verifies",
+          "target": "ADR-002"
+        },
+        {
+          "type": "verifies",
+          "target": "BR-001"
+        },
+        {
+          "type": "verifies",
+          "target": "BR-004"
+        },
+        {
+          "type": "verifies",
+          "target": "DR-002"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-SUB-001"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-SUB-001": "192bb64b537e2ddf8c3671f740ce6fea2dd0ef331b85bea487a479866e7b9a8e",
+        "file:tests/unit/test_domain.py": "8eef03fc8f38f405a5d794210926c4beee8cb4f32e7f737647ea6e05e18d7013",
+        "ADR-002": "63638089ba634236f4a91d0af081e5f3748a080c9d3a292fecf6efc8d8a6f8bb",
+        "BR-001": "23f74d7324c55a49dcc3d0fcf74396d66406460be2b1a7075e0252a13d503f06",
+        "BR-004": "434a346367c527fbf705516ca83bde5430ee762c2ff3035fe4fb97d93b30ee50",
+        "DR-002": "e0975531c0479031d28db481806da422fbfc9e0ff5750a44ed36c19a60a07578",
+        "FR-CALC-SUB-001": "37ea680d3ef543e17e9d17a6934f143fd246481e8695797d9bb9f1c3f9b92b9b"
+      }
+    },
+    "test:quality.test_extraction": {
+      "kind": "test",
+      "path": "tests/quality/test_trace_check.py",
+      "sha256": "c6316e9c947ab18832ad361a6ceddb9272953af8fc3e920ba523165c60f1bf9a",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:tests/quality/test_trace_check.py"
+        },
+        {
+          "type": "verifies",
+          "target": "ADR-004"
+        },
+        {
+          "type": "verifies",
+          "target": "NFR-006"
+        }
+      ],
+      "source_hashes": {
+        "file:tests/quality/test_trace_check.py": "b58e3d2c07408e87e48c3403424f44130fed3c874638870858bfb6514f3dd722",
+        "ADR-004": "4d0d9637e9b0f2f25587c58390c19d772cafe52cebe92d9291d55987cd94f54a",
+        "NFR-006": "f126e453186f3590c90406f3b57b9b32eec9ea46ecf20bde402817e2bbd858bb"
+      }
+    },
+    "test:quality.test_id_schema": {
+      "kind": "test",
+      "path": "tests/quality/test_trace_check.py",
+      "sha256": "5e6a4a4a00a87754ec101fd131902b5f4ea90021e3b05a81e4b3b0466b393b4c",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:tests/quality/test_trace_check.py"
+        },
+        {
+          "type": "verifies",
+          "target": "ADR-004"
+        },
+        {
+          "type": "verifies",
+          "target": "NFR-006"
+        }
+      ],
+      "source_hashes": {
+        "file:tests/quality/test_trace_check.py": "b58e3d2c07408e87e48c3403424f44130fed3c874638870858bfb6514f3dd722",
+        "ADR-004": "4d0d9637e9b0f2f25587c58390c19d772cafe52cebe92d9291d55987cd94f54a",
+        "NFR-006": "f126e453186f3590c90406f3b57b9b32eec9ea46ecf20bde402817e2bbd858bb"
+      }
+    },
+    "test:quality.test_impact": {
+      "kind": "test",
+      "path": "tests/quality/test_trace_check.py",
+      "sha256": "f45ff190b13d7f3acdcaacdcdc49b41ae3f9150919161f71fb986e32f9d416d3",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:tests/quality/test_trace_check.py"
+        },
+        {
+          "type": "verifies",
+          "target": "ADR-004"
+        },
+        {
+          "type": "verifies",
+          "target": "NFR-006"
+        }
+      ],
+      "source_hashes": {
+        "file:tests/quality/test_trace_check.py": "b58e3d2c07408e87e48c3403424f44130fed3c874638870858bfb6514f3dd722",
+        "ADR-004": "4d0d9637e9b0f2f25587c58390c19d772cafe52cebe92d9291d55987cd94f54a",
+        "NFR-006": "f126e453186f3590c90406f3b57b9b32eec9ea46ecf20bde402817e2bbd858bb"
+      }
+    },
+    "test:quality.test_real_file_change": {
+      "kind": "test",
+      "path": "tests/quality/test_trace_check.py",
+      "sha256": "79666f2f61962765c07b9bea78cf298de5b66f43b382cd3dd56fe63e8c827ee8",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:tests/quality/test_trace_check.py"
+        },
+        {
+          "type": "verifies",
+          "target": "ADR-004"
+        },
+        {
+          "type": "verifies",
+          "target": "NFR-006"
+        }
+      ],
+      "source_hashes": {
+        "file:tests/quality/test_trace_check.py": "b58e3d2c07408e87e48c3403424f44130fed3c874638870858bfb6514f3dd722",
+        "ADR-004": "4d0d9637e9b0f2f25587c58390c19d772cafe52cebe92d9291d55987cd94f54a",
+        "NFR-006": "f126e453186f3590c90406f3b57b9b32eec9ea46ecf20bde402817e2bbd858bb"
+      }
+    },
+    "test:quality.test_reverse_impact": {
+      "kind": "test",
+      "path": "tests/quality/test_trace_check.py",
+      "sha256": "ccfb8c4d93fd80a1b1a534a42bd6ece4369d85a00231e9c2ceaee5389286c5b3",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:tests/quality/test_trace_check.py"
+        },
+        {
+          "type": "verifies",
+          "target": "ADR-004"
+        },
+        {
+          "type": "verifies",
+          "target": "NFR-006"
+        }
+      ],
+      "source_hashes": {
+        "file:tests/quality/test_trace_check.py": "b58e3d2c07408e87e48c3403424f44130fed3c874638870858bfb6514f3dd722",
+        "ADR-004": "4d0d9637e9b0f2f25587c58390c19d772cafe52cebe92d9291d55987cd94f54a",
+        "NFR-006": "f126e453186f3590c90406f3b57b9b32eec9ea46ecf20bde402817e2bbd858bb"
+      }
+    },
+    "test:ui.test_calculation_and_clear": {
+      "kind": "test",
+      "path": "tests/ui/test_calculator.py",
+      "sha256": "2c2a2ec484fbe10268a3dc92e613aa4b032b6d1abb279a0d66a92382947f9763",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-003"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/ui/test_calculator.py"
+        },
+        {
+          "type": "verifies",
+          "target": "CON-002"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-001"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-003"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-ADD-001"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-SUB-001"
+        },
+        {
+          "type": "verifies",
+          "target": "NFR-003"
+        },
+        {
+          "type": "verifies",
+          "target": "UI-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-003": "5e69ea69983c2b39257c29e4eec1dcc6b81b576a95cb606349be0e6a337ead5e",
+        "file:tests/ui/test_calculator.py": "96a56dd7e69b63e9fba8934d7ad840920dc393716dc4017ff6508c6023f1550d",
+        "CON-002": "8bab127f7d30742a8422b47039a74dda056179e16b3d4efadbf251a2dca76ef0",
+        "FR-CALC-001": "2de8a6921a8add129ad3aa16c18f8a7b99ce697de5842f558e50aa155f416f23",
+        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-ADD-001": "863a19b079823919463b37403f841ee6129516e0e37065cd562c446fd6aa5d58",
+        "FR-CALC-SUB-001": "37ea680d3ef543e17e9d17a6934f143fd246481e8695797d9bb9f1c3f9b92b9b",
+        "NFR-003": "be897d5b7ce845c1b200863718102b5a3499854c80ebbee758eb12755c6c32c4",
+        "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
+      }
+    },
+    "test:ui.test_invalid_then_retry": {
+      "kind": "test",
+      "path": "tests/ui/test_calculator.py",
+      "sha256": "f94690f4205171f4cacafae140cde70f8c3a6772ec7b6cc1189699772d4abb38",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-004"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/ui/test_calculator.py"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-002"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-003"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-004"
+        },
+        {
+          "type": "verifies",
+          "target": "NFR-002"
+        },
+        {
+          "type": "verifies",
+          "target": "UI-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-004": "ce7d6b6fe872b0a10ca3df3a923c3d360fef2916836fad876df949f7bd2feece",
+        "file:tests/ui/test_calculator.py": "96a56dd7e69b63e9fba8934d7ad840920dc393716dc4017ff6508c6023f1550d",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
+        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29",
+        "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
+      }
+    },
+    "test:ui.test_network_then_retry": {
+      "kind": "test",
+      "path": "tests/ui/test_calculator.py",
+      "sha256": "3fe118f48440904f7950bfcdff6c022e2b62040f97bd7a68936d3c047c789d3e",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-005"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/ui/test_calculator.py"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-004"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-005"
+        },
+        {
+          "type": "verifies",
+          "target": "NFR-002"
+        },
+        {
+          "type": "verifies",
+          "target": "UI-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-005": "dc8aae572831c3ebe38c98688affda8a9286839f318188313dc02bc86bd62fd4",
+        "file:tests/ui/test_calculator.py": "96a56dd7e69b63e9fba8934d7ad840920dc393716dc4017ff6508c6023f1550d",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
+        "FR-CALC-005": "142c5a84ff02c64a8eee372bdc2354450a51a4338854a7aa5f09c0dff2d09896",
+        "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29",
+        "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
+      }
+    },
+    "test:ui.test_pending": {
+      "kind": "test",
+      "path": "tests/ui/test_calculator.py",
+      "sha256": "14da5dfe463fca4d0138ee187b20cfdc4703bd91ce2f360e48d0646136a51d04",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-008"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/ui/test_calculator.py"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-003"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-005"
+        },
+        {
+          "type": "verifies",
+          "target": "UI-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-008": "c8bce33f9229c251efd918e8a41db3dc1c50d2ac5c166a3f71b352f66dbfffe5",
+        "file:tests/ui/test_calculator.py": "96a56dd7e69b63e9fba8934d7ad840920dc393716dc4017ff6508c6023f1550d",
+        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-005": "142c5a84ff02c64a8eee372bdc2354450a51a4338854a7aa5f09c0dff2d09896",
+        "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
+      }
+    },
+    "test:ui.test_responsive_keyboard": {
+      "kind": "test",
+      "path": "tests/ui/test_calculator.py",
+      "sha256": "9eac48819c28fb00cc0afc3a79ba459b700816489f8683ba60a11fd221008274",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-006"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/ui/test_calculator.py"
+        },
+        {
+          "type": "verifies",
+          "target": "CON-002"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-001"
+        },
+        {
+          "type": "verifies",
+          "target": "NFR-001"
+        },
+        {
+          "type": "verifies",
+          "target": "UI-CALC-001"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-006": "d06692926319c1376dfc00c6701001630c9ea86183704b8bd0f3398acbb7b2ed",
+        "file:tests/ui/test_calculator.py": "96a56dd7e69b63e9fba8934d7ad840920dc393716dc4017ff6508c6023f1550d",
+        "CON-002": "8bab127f7d30742a8422b47039a74dda056179e16b3d4efadbf251a2dca76ef0",
+        "FR-CALC-001": "2de8a6921a8add129ad3aa16c18f8a7b99ce697de5842f558e50aa155f416f23",
+        "NFR-001": "d5c2d625ca2d3842bb3a196117571f936a888625be822e558f4f7059d637e50e",
+        "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
+      }
+    }
+  }
+}
