@@ -2399,7 +2399,7 @@
     "file:.github/workflows/ci.yml": {
       "kind": "file",
       "path": ".github/workflows/ci.yml",
-      "sha256": "40e310e9094ef42e452f8dfb9d7355ee889d7603aaa21c3a8dad84a7012f1445",
+      "sha256": "6be026f1eb6a71be80a1fe3a86a66e1102a99fa9d2bb162a9baaf41d1c354d8a",
       "relations": [],
       "source_hashes": {}
     },
@@ -2434,7 +2434,7 @@
     "file:README.md": {
       "kind": "file",
       "path": "README.md",
-      "sha256": "e77de672aa927d8e352647831ed4cb19ffc9bbb7def698b4b39eb8ac92bcc62b",
+      "sha256": "975227772092df684a763649efa91457a654ea4ff5a020a0fc310dbe65e46a58",
       "relations": [],
       "source_hashes": {}
     },

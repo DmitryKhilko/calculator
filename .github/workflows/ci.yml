@@ -55,6 +55,11 @@ jobs:
         with:
           name: zensical-site
           path: site/
+      - name: Package Zensical for GitHub Pages
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site/
   container:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -111,3 +116,22 @@ jobs:
               else:
                   assert response.status == 200 and body == {"result":expected}
           PY
+
+  pages:
+    if: github.ref == 'refs/heads/main'
+    needs: [verification, container]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish Zensical
+        id: deployment
+        uses: actions/deploy-pages@v5

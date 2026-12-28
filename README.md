@@ -126,6 +126,8 @@ Multi-stage Dockerfile собирает интерфейс, устанавлив
 
 ## Документация Zensical
 
+[Открыть документацию Calculator](https://dmitrykhilko.github.io/calculator/). После успешных проверок и Docker smoke в main GitHub Actions публикует содержимое site/ в GitHub Pages. Приложение запускается отдельно.
+
     uv run --locked zensical build --strict
     uv run --locked zensical serve --dev-addr 127.0.0.1:8001
 
