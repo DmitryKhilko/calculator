@@ -98,3 +98,16 @@ def test_openapi(client):
     assert set(request["required"]) == {"operation","left","right"}
     assert request["additionalProperties"] is False
     assert request["properties"]["left"]["type"] == "string"
+
+
+# trace-unit: test:api.test_unreadable_json | verifies: FR-CALC-002 FR-CALC-004 DR-CALC-002 AR-CALC-001 | acceptance: AC-CALC-002
+@pytest.mark.parametrize("payload", [b'\xff', b'9' * 5000], ids=["invalid-encoding", "oversized-number"])
+def test_unreadable_json(client, payload):
+    response = client.post("/api/v1/calculate", content=payload,
+                           headers={"Content-Type": "application/json"})
+    assert response.status_code == 422
+    assert response.json() == {"error": {
+        "code": "validation_error",
+        "message": "Проверьте введённые данные.",
+        "fields": {"request": "Проверьте структуру JSON-запроса."},
+    }}

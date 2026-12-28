@@ -16,7 +16,7 @@ Calculator 0.1.0. SR-001, ADR-003, NFR-004, NFR-005. Python 3.14.11, uv, Node 24
     uv sync --locked
     npm --prefix frontend ci
     npm --prefix frontend run build
-    uv run uvicorn calculator.main:app --host 127.0.0.1 --port 8000
+    uv run --locked uvicorn calculator.main:app --host 127.0.0.1 --port 8000
 
 Контейнер:
 
@@ -27,7 +27,7 @@ Calculator 0.1.0. SR-001, ADR-003, NFR-004, NFR-005. Python 3.14.11, uv, Node 24
 
 ## CI и готовность
 
-GitHub Actions: .github/workflows/ci.yml. Проверки lock, React build, trace, pytest unit/API/quality, Playwright Chromium, Zensical, Docker build и HTTP smoke. Отчёты и site сохраняются как Actions artifacts. Версия поставки — реально собранный commit и образ, не список планов. До выполнения обязательных проверок не считать выпуск подтверждённым. Развертывание пользователем — отдельное событие.
+GitHub Actions: .github/workflows/ci.yml. Проверки lock, React build, trace, pytest unit/API/quality, Playwright Chromium, Zensical, Docker build и HTTP smoke (healthy, UI, JS, CSS, обе операции, 422). Отчёты и site сохраняются как Actions artifacts. Версия поставки — реально собранный commit и образ, не список планов. До выполнения обязательных проверок не считать выпуск подтверждённым. Развертывание пользователем — отдельное событие.
 
 ## Runbook
 

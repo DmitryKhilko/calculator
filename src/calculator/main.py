@@ -4,6 +4,7 @@ from pathlib import Path
 import os
 
 from fastapi import FastAPI, HTTPException, Request
+from fastapi.exception_handlers import http_exception_handler
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
@@ -37,6 +38,14 @@ async def validation_error(_request: Request, exc: RequestValidationError) -> JS
     return JSONResponse(status_code=422, content=ErrorResponse(error=details).model_dump())
 
 
+# trace-unit: code:main.body_error | implements: FR-CALC-002 FR-CALC-004 DR-CALC-002 ADR-005
+async def body_error(request: Request, exc: HTTPException):
+    """Ошибки декодирования до валидации модели FastAPI оборачивает в HTTP 400."""
+    if request.scope.get("endpoint") is compute and isinstance(exc.__cause__, (ValueError, RecursionError)):
+        return await validation_error(request, RequestValidationError([{"loc": ("body",)}]))
+    return await http_exception_handler(request, exc)
+
+
 # trace-unit: code:main.compute | implements: AR-CALC-001 FR-CALC-ADD-001 FR-CALC-SUB-001 FR-CALC-002 BR-005 NFR-003
 def compute(request: CalculationRequest) -> CalculationResponse:
     """Обрабатывает один независимый REST-запрос."""
@@ -61,6 +70,7 @@ def create_app(ui_dir: Path | None = None) -> FastAPI:
         version="0.1.0",
         debug=False,
     )
+    application.add_exception_handler(400, body_error)
     application.add_exception_handler(RequestValidationError, validation_error)
     application.add_api_route(
         "/api/v1/calculate",

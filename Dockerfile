@@ -2,7 +2,7 @@
 FROM node:24-bookworm-slim AS frontend-build
 WORKDIR /ui
 COPY frontend/package.json frontend/package-lock.json ./
-RUN npm ci
+RUN --mount=type=secret,id=ca NODE_EXTRA_CA_CERTS=/run/secrets/ca npm ci
 COPY frontend/index.html frontend/vite.config.js ./
 COPY frontend/src ./src
 RUN npm run build
@@ -13,7 +13,8 @@ ENV UV_LINK_MODE=copy UV_PYTHON_DOWNLOADS=never PYTHONUNBUFFERED=1 PYTHONDONTWRI
 WORKDIR /app
 COPY pyproject.toml uv.lock .python-version ./
 COPY src ./src
-RUN uv sync --locked --no-dev --no-editable \
+RUN --mount=type=secret,id=ca if [ -f /run/secrets/ca ]; then export SSL_CERT_FILE=/run/secrets/ca; fi \
+    && uv sync --locked --no-dev --no-editable \
     && groupadd --gid 10001 calculator \
     && useradd --uid 10001 --gid 10001 --no-create-home calculator
 COPY --from=frontend-build /ui/dist ./frontend/dist

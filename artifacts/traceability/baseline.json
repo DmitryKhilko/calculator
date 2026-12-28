@@ -153,7 +153,7 @@
         "BR-003": "0faed294472ac316eec558702bc47daad73608d52d360eeb036077f3b1e64cea",
         "CON-002": "8bab127f7d30742a8422b47039a74dda056179e16b3d4efadbf251a2dca76ef0",
         "FR-CALC-001": "2de8a6921a8add129ad3aa16c18f8a7b99ce697de5842f558e50aa155f416f23",
-        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-003": "f83d2d472725abfecb1b90b24269ecf3e958c9aa114b6fe63c8408b3c921851d",
         "FR-CALC-ADD-001": "863a19b079823919463b37403f841ee6129516e0e37065cd562c446fd6aa5d58",
         "FR-CALC-SUB-001": "37ea680d3ef543e17e9d17a6934f143fd246481e8695797d9bb9f1c3f9b92b9b",
         "NFR-003": "be897d5b7ce845c1b200863718102b5a3499854c80ebbee758eb12755c6c32c4",
@@ -193,7 +193,7 @@
       "source_hashes": {
         "file:docs/requirements/features/calc/acceptance.feature": "a978ab01eeb6d1f7de2f588966430c058d9bb1f1e906add5448124898ca8d436",
         "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
-        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-003": "f83d2d472725abfecb1b90b24269ecf3e958c9aa114b6fe63c8408b3c921851d",
         "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
         "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29",
         "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
@@ -339,7 +339,7 @@
       ],
       "source_hashes": {
         "file:docs/requirements/features/calc/acceptance.feature": "a978ab01eeb6d1f7de2f588966430c058d9bb1f1e906add5448124898ca8d436",
-        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-003": "f83d2d472725abfecb1b90b24269ecf3e958c9aa114b6fe63c8408b3c921851d",
         "FR-CALC-005": "142c5a84ff02c64a8eee372bdc2354450a51a4338854a7aa5f09c0dff2d09896",
         "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29",
         "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
@@ -994,7 +994,7 @@
     "FR-CALC-003": {
       "kind": "requirement",
       "path": "docs/requirements/features/calc/system-requirements.md",
-      "sha256": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+      "sha256": "f83d2d472725abfecb1b90b24269ecf3e958c9aa114b6fe63c8408b3c921851d",
       "relations": [
         {
           "type": "traces",
@@ -1364,7 +1364,7 @@
       "source_hashes": {
         "CON-002": "8bab127f7d30742a8422b47039a74dda056179e16b3d4efadbf251a2dca76ef0",
         "FR-CALC-001": "2de8a6921a8add129ad3aa16c18f8a7b99ce697de5842f558e50aa155f416f23",
-        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-003": "f83d2d472725abfecb1b90b24269ecf3e958c9aa114b6fe63c8408b3c921851d",
         "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
         "FR-CALC-005": "142c5a84ff02c64a8eee372bdc2354450a51a4338854a7aa5f09c0dff2d09896",
         "NFR-001": "d5c2d625ca2d3842bb3a196117571f936a888625be822e558f4f7059d637e50e"
@@ -1669,6 +1669,40 @@
         "FR-CALC-SUB-001": "37ea680d3ef543e17e9d17a6934f143fd246481e8695797d9bb9f1c3f9b92b9b"
       }
     },
+    "code:main.body_error": {
+      "kind": "code",
+      "path": "src/calculator/main.py",
+      "sha256": "503903fa3121714a86616f3fded061e15fd193ad0c0872b8c04c3b0a399a93dd",
+      "relations": [
+        {
+          "type": "context",
+          "target": "file:src/calculator/main.py"
+        },
+        {
+          "type": "implements",
+          "target": "ADR-005"
+        },
+        {
+          "type": "implements",
+          "target": "DR-CALC-002"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-002"
+        },
+        {
+          "type": "implements",
+          "target": "FR-CALC-004"
+        }
+      ],
+      "source_hashes": {
+        "file:src/calculator/main.py": "40478e999d77ac7f757b334f09960b512119ca1e645d9d60725eb04231590c44",
+        "ADR-005": "3930815acfa394f9f609c23ab1aafdf8c08345ecb5eb8303a7887a6de962232a",
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200"
+      }
+    },
     "code:main.compute": {
       "kind": "code",
       "path": "src/calculator/main.py",
@@ -1704,7 +1738,7 @@
         }
       ],
       "source_hashes": {
-        "file:src/calculator/main.py": "595d8ad5a61220650beef86c67cb3eab479a160a2363bb0d5289faa90742ac59",
+        "file:src/calculator/main.py": "40478e999d77ac7f757b334f09960b512119ca1e645d9d60725eb04231590c44",
         "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
         "BR-005": "89b325844e797a8cfc93a99d96ba9af0bea9e123007ac6cea18c6a0ba6980cad",
         "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
@@ -1716,7 +1750,7 @@
     "code:main.create_app": {
       "kind": "code",
       "path": "src/calculator/main.py",
-      "sha256": "5a8024d79464035d0dba2e72dd7aa0e2d7dea0056904b0f78ff21bf7a41f1c4d",
+      "sha256": "909d7ab03c108fd59df277d238fc416fab39bde82cb55f6a9b98fceec3d57adc",
       "relations": [
         {
           "type": "context",
@@ -1744,7 +1778,7 @@
         }
       ],
       "source_hashes": {
-        "file:src/calculator/main.py": "595d8ad5a61220650beef86c67cb3eab479a160a2363bb0d5289faa90742ac59",
+        "file:src/calculator/main.py": "40478e999d77ac7f757b334f09960b512119ca1e645d9d60725eb04231590c44",
         "ADR-001": "6cdcdcc8ed0cbc7210881111698339039124e965d62584b1578f5e840bf315d2",
         "AR-001": "b5358ad8875f3eb22417b6b656eae6ed84bc2bf170f04594835facb4300d9411",
         "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
@@ -1771,7 +1805,7 @@
         }
       ],
       "source_hashes": {
-        "file:src/calculator/main.py": "595d8ad5a61220650beef86c67cb3eab479a160a2363bb0d5289faa90742ac59",
+        "file:src/calculator/main.py": "40478e999d77ac7f757b334f09960b512119ca1e645d9d60725eb04231590c44",
         "AR-001": "b5358ad8875f3eb22417b6b656eae6ed84bc2bf170f04594835facb4300d9411",
         "NFR-005": "d6645aae85f5468215faed3c5173c57e0c1d45a4da952823f276c43574fc2a16"
       }
@@ -1795,7 +1829,7 @@
         }
       ],
       "source_hashes": {
-        "file:src/calculator/main.py": "595d8ad5a61220650beef86c67cb3eab479a160a2363bb0d5289faa90742ac59",
+        "file:src/calculator/main.py": "40478e999d77ac7f757b334f09960b512119ca1e645d9d60725eb04231590c44",
         "ADR-001": "6cdcdcc8ed0cbc7210881111698339039124e965d62584b1578f5e840bf315d2",
         "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
       }
@@ -1835,7 +1869,7 @@
         }
       ],
       "source_hashes": {
-        "file:src/calculator/main.py": "595d8ad5a61220650beef86c67cb3eab479a160a2363bb0d5289faa90742ac59",
+        "file:src/calculator/main.py": "40478e999d77ac7f757b334f09960b512119ca1e645d9d60725eb04231590c44",
         "ADR-005": "3930815acfa394f9f609c23ab1aafdf8c08345ecb5eb8303a7887a6de962232a",
         "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
         "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
@@ -1863,7 +1897,7 @@
         }
       ],
       "source_hashes": {
-        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "file:tests/api/test_api.py": "c45535b41344421097e3657a032e18c9ba698ff22a93d5c19c61c013449e98c7",
         "ADR-001": "6cdcdcc8ed0cbc7210881111698339039124e965d62584b1578f5e840bf315d2",
         "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7"
       }
@@ -2175,7 +2209,7 @@
         "file:frontend/src/App.jsx": "529c286f8053e7dc5dfbc5e05db5562ccb7e11a7c287de13177771a1983350cf",
         "CON-002": "8bab127f7d30742a8422b47039a74dda056179e16b3d4efadbf251a2dca76ef0",
         "FR-CALC-001": "2de8a6921a8add129ad3aa16c18f8a7b99ce697de5842f558e50aa155f416f23",
-        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-003": "f83d2d472725abfecb1b90b24269ecf3e958c9aa114b6fe63c8408b3c921851d",
         "FR-CALC-005": "142c5a84ff02c64a8eee372bdc2354450a51a4338854a7aa5f09c0dff2d09896",
         "NFR-001": "d5c2d625ca2d3842bb3a196117571f936a888625be822e558f4f7059d637e50e",
         "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
@@ -2201,7 +2235,7 @@
       ],
       "source_hashes": {
         "file:frontend/src/App.jsx": "529c286f8053e7dc5dfbc5e05db5562ccb7e11a7c287de13177771a1983350cf",
-        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-003": "f83d2d472725abfecb1b90b24269ecf3e958c9aa114b6fe63c8408b3c921851d",
         "FR-CALC-005": "142c5a84ff02c64a8eee372bdc2354450a51a4338854a7aa5f09c0dff2d09896"
       }
     },
@@ -2233,7 +2267,7 @@
       ],
       "source_hashes": {
         "file:frontend/src/App.jsx": "529c286f8053e7dc5dfbc5e05db5562ccb7e11a7c287de13177771a1983350cf",
-        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-003": "f83d2d472725abfecb1b90b24269ecf3e958c9aa114b6fe63c8408b3c921851d",
         "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
         "FR-CALC-005": "142c5a84ff02c64a8eee372bdc2354450a51a4338854a7aa5f09c0dff2d09896",
         "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29"
@@ -2365,7 +2399,7 @@
     "file:.github/workflows/ci.yml": {
       "kind": "file",
       "path": ".github/workflows/ci.yml",
-      "sha256": "0378239665b2ccef831878e6863a9ec3c8fdb1aa0dd4f7706872460b6cbd5fdb",
+      "sha256": "40e310e9094ef42e452f8dfb9d7355ee889d7603aaa21c3a8dad84a7012f1445",
       "relations": [],
       "source_hashes": {}
     },
@@ -2393,14 +2427,14 @@
     "file:Dockerfile": {
       "kind": "file",
       "path": "Dockerfile",
-      "sha256": "e9d89543660ec8438120192f2ddcf69a13d4528f7a4698a4f5635df2e080b1f1",
+      "sha256": "f3f53850611a26e04e28e84097fd5dfdd8156dd8edd3d98c48e5e9ecd05cbdab",
       "relations": [],
       "source_hashes": {}
     },
     "file:README.md": {
       "kind": "file",
       "path": "README.md",
-      "sha256": "2ef64b5f3fb7dbe5007d098d1977cc5ff6e2269a9c00256289c0cc325250e39b",
+      "sha256": "e77de672aa927d8e352647831ed4cb19ffc9bbb7def698b4b39eb8ac92bcc62b",
       "relations": [],
       "source_hashes": {}
     },
@@ -2435,14 +2469,14 @@
     "file:docs/operations/deployment.md": {
       "kind": "file",
       "path": "docs/operations/deployment.md",
-      "sha256": "b939d51c26864d95e1ecc54f78ca5afed439892c5685bbaca5825db33c7e278c",
+      "sha256": "2baeee5b7172269f97069f3fc0c2a4932c4838a567f0e16dee102c2e2a14eec2",
       "relations": [],
       "source_hashes": {}
     },
     "file:docs/quality/acceptance-index.md": {
       "kind": "file",
       "path": "docs/quality/acceptance-index.md",
-      "sha256": "76926c7cf42f4cc48cadba33b17c8af1103113e4277af95d07c032a33da7802b",
+      "sha256": "048a8113012abe8708c2a19631d96569b0da2828e643063bd72a2ff96bf3378f",
       "relations": [],
       "source_hashes": {}
     },
@@ -2519,7 +2553,7 @@
     "file:docs/requirements/features/calc/system-requirements.md": {
       "kind": "file",
       "path": "docs/requirements/features/calc/system-requirements.md",
-      "sha256": "b982c06957f067638ff3a367816154215ead1de1b2b12eeb3198c5c75d8d124c",
+      "sha256": "f687de346becf8c552af84f3aa06eb427173f3ea58cfe5fb3f904ba1deb7156f",
       "relations": [],
       "source_hashes": {}
     },
@@ -2701,7 +2735,7 @@
     "file:src/calculator/main.py": {
       "kind": "file",
       "path": "src/calculator/main.py",
-      "sha256": "595d8ad5a61220650beef86c67cb3eab479a160a2363bb0d5289faa90742ac59",
+      "sha256": "40478e999d77ac7f757b334f09960b512119ca1e645d9d60725eb04231590c44",
       "relations": [],
       "source_hashes": {}
     },
@@ -2715,7 +2749,7 @@
     "file:tests/api/test_api.py": {
       "kind": "file",
       "path": "tests/api/test_api.py",
-      "sha256": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+      "sha256": "c45535b41344421097e3657a032e18c9ba698ff22a93d5c19c61c013449e98c7",
       "relations": [],
       "source_hashes": {}
     },
@@ -2796,7 +2830,7 @@
       ],
       "source_hashes": {
         "AC-CALC-ADD-001": "9e0cdcd05e45553bffeec69a8517062e2903eaf6076f32fbc811801660adc0fb",
-        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "file:tests/api/test_api.py": "c45535b41344421097e3657a032e18c9ba698ff22a93d5c19c61c013449e98c7",
         "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
         "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
         "FR-CALC-ADD-001": "863a19b079823919463b37403f841ee6129516e0e37065cd562c446fd6aa5d58"
@@ -2834,7 +2868,7 @@
       ],
       "source_hashes": {
         "AC-CALC-001": "c8a6a6c319ad5bcf5edacee28db48a62d86a3e14d46a1118b0b04acc8b756f29",
-        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "file:tests/api/test_api.py": "c45535b41344421097e3657a032e18c9ba698ff22a93d5c19c61c013449e98c7",
         "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
         "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
         "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
@@ -2881,7 +2915,7 @@
       ],
       "source_hashes": {
         "AC-CALC-002": "8ef0c6cb35d68b699e4152b11679594888692ff97332413afd35df2a8f73271b",
-        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "file:tests/api/test_api.py": "c45535b41344421097e3657a032e18c9ba698ff22a93d5c19c61c013449e98c7",
         "CON-001": "eedc25fe9165dbeb3dfa9091f21b0342fde3626ecd0651ab2af930f23b117832",
         "DR-CALC-001": "1a8c1d8da8a723134cbecb580e130a057d89e77955c0b6a4f5d90e88444b3e10",
         "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
@@ -2926,7 +2960,7 @@
       ],
       "source_hashes": {
         "AC-CALC-007": "1f0be1bab4af0a3aba0f5e58479dcf447de9b6bf4ce1ae4326ce21505ef94041",
-        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "file:tests/api/test_api.py": "c45535b41344421097e3657a032e18c9ba698ff22a93d5c19c61c013449e98c7",
         "AR-001": "b5358ad8875f3eb22417b6b656eae6ed84bc2bf170f04594835facb4300d9411",
         "BR-005": "89b325844e797a8cfc93a99d96ba9af0bea9e123007ac6cea18c6a0ba6980cad",
         "CON-004": "436234b8ce418f4ff737d4b126beb8ec56fdba15c5c9379ef3f72aaea1657515",
@@ -2966,7 +3000,7 @@
       ],
       "source_hashes": {
         "AC-CALC-002": "8ef0c6cb35d68b699e4152b11679594888692ff97332413afd35df2a8f73271b",
-        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "file:tests/api/test_api.py": "c45535b41344421097e3657a032e18c9ba698ff22a93d5c19c61c013449e98c7",
         "ADR-005": "3930815acfa394f9f609c23ab1aafdf8c08345ecb5eb8303a7887a6de962232a",
         "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
         "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29",
@@ -3000,7 +3034,7 @@
         }
       ],
       "source_hashes": {
-        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "file:tests/api/test_api.py": "c45535b41344421097e3657a032e18c9ba698ff22a93d5c19c61c013449e98c7",
         "AR-001": "b5358ad8875f3eb22417b6b656eae6ed84bc2bf170f04594835facb4300d9411",
         "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
         "DR-CALC-001": "1a8c1d8da8a723134cbecb580e130a057d89e77955c0b6a4f5d90e88444b3e10",
@@ -3035,10 +3069,49 @@
       ],
       "source_hashes": {
         "AC-CALC-SUB-001": "192bb64b537e2ddf8c3671f740ce6fea2dd0ef331b85bea487a479866e7b9a8e",
-        "file:tests/api/test_api.py": "22c2cf549aebdcbe4600ff951098c275d23923645bd66ad424dba1d074d3e763",
+        "file:tests/api/test_api.py": "c45535b41344421097e3657a032e18c9ba698ff22a93d5c19c61c013449e98c7",
         "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
         "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
         "FR-CALC-SUB-001": "37ea680d3ef543e17e9d17a6934f143fd246481e8695797d9bb9f1c3f9b92b9b"
+      }
+    },
+    "test:api.test_unreadable_json": {
+      "kind": "test",
+      "path": "tests/api/test_api.py",
+      "sha256": "c5b426bc35a9d6e54057047349f655779fb052221b0692bc89ad73e800530762",
+      "relations": [
+        {
+          "type": "acceptance",
+          "target": "AC-CALC-002"
+        },
+        {
+          "type": "context",
+          "target": "file:tests/api/test_api.py"
+        },
+        {
+          "type": "verifies",
+          "target": "AR-CALC-001"
+        },
+        {
+          "type": "verifies",
+          "target": "DR-CALC-002"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-002"
+        },
+        {
+          "type": "verifies",
+          "target": "FR-CALC-004"
+        }
+      ],
+      "source_hashes": {
+        "AC-CALC-002": "8ef0c6cb35d68b699e4152b11679594888692ff97332413afd35df2a8f73271b",
+        "file:tests/api/test_api.py": "c45535b41344421097e3657a032e18c9ba698ff22a93d5c19c61c013449e98c7",
+        "AR-CALC-001": "98b1e6363da2efe9b67b40a9e45244bbbd0ce2ab15c921cd27e6d9cf69e717c7",
+        "DR-CALC-002": "728f76c99fea720195d3545fbe45d779839c3c474c9a0e81c3b923071ad83058",
+        "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
+        "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200"
       }
     },
     "test:domain.test_add": {
@@ -3427,7 +3500,7 @@
         "file:tests/ui/test_calculator.py": "96a56dd7e69b63e9fba8934d7ad840920dc393716dc4017ff6508c6023f1550d",
         "CON-002": "8bab127f7d30742a8422b47039a74dda056179e16b3d4efadbf251a2dca76ef0",
         "FR-CALC-001": "2de8a6921a8add129ad3aa16c18f8a7b99ce697de5842f558e50aa155f416f23",
-        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-003": "f83d2d472725abfecb1b90b24269ecf3e958c9aa114b6fe63c8408b3c921851d",
         "FR-CALC-ADD-001": "863a19b079823919463b37403f841ee6129516e0e37065cd562c446fd6aa5d58",
         "FR-CALC-SUB-001": "37ea680d3ef543e17e9d17a6934f143fd246481e8695797d9bb9f1c3f9b92b9b",
         "NFR-003": "be897d5b7ce845c1b200863718102b5a3499854c80ebbee758eb12755c6c32c4",
@@ -3472,7 +3545,7 @@
         "AC-CALC-004": "ce7d6b6fe872b0a10ca3df3a923c3d360fef2916836fad876df949f7bd2feece",
         "file:tests/ui/test_calculator.py": "96a56dd7e69b63e9fba8934d7ad840920dc393716dc4017ff6508c6023f1550d",
         "FR-CALC-002": "c4f18ec880eda666365cda672d6f90f70fe6e8517696d987e335bcc58d1adb16",
-        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-003": "f83d2d472725abfecb1b90b24269ecf3e958c9aa114b6fe63c8408b3c921851d",
         "FR-CALC-004": "a71fe51061f34b39dab3943c0cbcebd6a446407ea8149c7f2cb6d93ccf000200",
         "NFR-002": "e9d6e3e0a530b4203fc4b56ca4d7d3e294c0ce484c4faba467990156b3a69f29",
         "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
@@ -3546,7 +3619,7 @@
       "source_hashes": {
         "AC-CALC-008": "c8bce33f9229c251efd918e8a41db3dc1c50d2ac5c166a3f71b352f66dbfffe5",
         "file:tests/ui/test_calculator.py": "96a56dd7e69b63e9fba8934d7ad840920dc393716dc4017ff6508c6023f1550d",
-        "FR-CALC-003": "3e236e67b0d106fdaa9286bd25ae8f9c1082ae85c3bd54be21bd8555b0773a5a",
+        "FR-CALC-003": "f83d2d472725abfecb1b90b24269ecf3e958c9aa114b6fe63c8408b3c921851d",
         "FR-CALC-005": "142c5a84ff02c64a8eee372bdc2354450a51a4338854a7aa5f09c0dff2d09896",
         "UI-CALC-001": "e6b134b299b4ae736f3d964d5b3a09e0290c9223a5c441b3efd361b4da7e71b5"
       }

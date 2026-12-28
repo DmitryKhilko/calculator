@@ -18,7 +18,7 @@ status: "Ready"
 | AC-CALC-ADD-001 | tests/unit/test_domain.py::test_add, tests/api/test_api.py::test_add |
 | AC-CALC-SUB-001 | test_subtract в domain и API |
 | AC-CALC-001 | test_invalid_operand, test_additional_invalid, test_bad_operand |
-| AC-CALC-002 | test_bad_request, test_no_input_leak |
+| AC-CALC-002 | test_bad_request, test_no_input_leak, test_unreadable_json |
 | AC-CALC-003 | test_calculation_and_clear |
 | AC-CALC-004 | test_invalid_then_retry |
 | AC-CALC-005 | test_network_then_retry |
